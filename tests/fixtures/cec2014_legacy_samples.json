@@ -1,0 +1,816 @@
+{
+  "source": "EAO/validation/cec14_functions.py (unchanged native evaluator)",
+  "source_dll_sha256": "f0ea775dfa9f2c2d6494c00e49d2f2111d99c5b5891ffd3325955e8ba49da41e",
+  "cases": [
+    {
+      "dimension": 10,
+      "function_id": 1,
+      "errors": {
+        "zero": 4604017118.155912,
+        "shift": 0,
+        "spread": 4869960661.756545
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 2,
+      "errors": {
+        "zero": 16424929591.945568,
+        "shift": 0,
+        "spread": 21131122642.467228
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 3,
+      "errors": {
+        "zero": 8798032.524563476,
+        "shift": 0,
+        "spread": 3789393.4128867006
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 4,
+      "errors": {
+        "zero": 11617.897331937622,
+        "shift": 0,
+        "spread": 6819.0094814659
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 5,
+      "errors": {
+        "zero": 21.92704321874453,
+        "shift": 0,
+        "spread": 21.281426146630565
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 6,
+      "errors": {
+        "zero": 15.13507216412961,
+        "shift": 0,
+        "spread": 20.755265708737966
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 7,
+      "errors": {
+        "zero": 419.37237380349984,
+        "shift": 0,
+        "spread": 851.4272614856
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 8,
+      "errors": {
+        "zero": 184.24557115189464,
+        "shift": 0,
+        "spread": 206.35669050536842
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 9,
+      "errors": {
+        "zero": 121.64765515404235,
+        "shift": 0,
+        "spread": 177.95655885702286
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 10,
+      "errors": {
+        "zero": 2369.983857702578,
+        "shift": 0,
+        "spread": 3803.3075609531497
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 11,
+      "errors": {
+        "zero": 2916.477215832031,
+        "shift": 0,
+        "spread": 3787.839241305558
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 12,
+      "errors": {
+        "zero": 11.01621413357725,
+        "shift": 0,
+        "spread": 7.060820507577773
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 13,
+      "errors": {
+        "zero": 8.072164863302305,
+        "shift": 0,
+        "spread": 15.03799285956029
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 14,
+      "errors": {
+        "zero": 66.11399874142853,
+        "shift": 0,
+        "spread": 50.91762941757656
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 15,
+      "errors": {
+        "zero": 112063.20584342665,
+        "shift": 0,
+        "spread": 6457476.329103081
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 16,
+      "errors": {
+        "zero": 4.783841364205728,
+        "shift": 0,
+        "spread": 5.263155633109591
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 17,
+      "errors": {
+        "zero": 33582563.0596224,
+        "shift": 0,
+        "spread": 106020545.2196561
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 18,
+      "errors": {
+        "zero": 199404013.78039557,
+        "shift": 0,
+        "spread": 3831633111.9902935
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 19,
+      "errors": {
+        "zero": 1139.1757814055372,
+        "shift": 0,
+        "spread": 329.1580943150566
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 20,
+      "errors": {
+        "zero": 824176075.7489578,
+        "shift": 0,
+        "spread": 8088232249.5909
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 21,
+      "errors": {
+        "zero": 2675462051.9326577,
+        "shift": 0,
+        "spread": 223084681.33943105
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 22,
+      "errors": {
+        "zero": 9323.440402324031,
+        "shift": 0,
+        "spread": 5791185.246464593
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 23,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 1737.3731887771964
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 24,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 427.00269998801923
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 25,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 263.53066874513615
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 26,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 934.6074979941363
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 27,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 4745.809262944732
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 28,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 4109.672236200311
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 29,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 1767928413.1511266
+      }
+    },
+    {
+      "dimension": 10,
+      "function_id": 30,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 2350236.808942144
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 1,
+      "errors": {
+        "zero": 2865743966.5223813,
+        "shift": 0,
+        "spread": 29886875058.656998
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 2,
+      "errors": {
+        "zero": 102775462725.3496,
+        "shift": 0,
+        "spread": 159217998014.10483
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 3,
+      "errors": {
+        "zero": 35553662.52390471,
+        "shift": 0,
+        "spread": 17174281599.222345
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 4,
+      "errors": {
+        "zero": 25429.800799269535,
+        "shift": 0,
+        "spread": 89636.8055805078
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 5,
+      "errors": {
+        "zero": 21.720009827179524,
+        "shift": 0,
+        "spread": 21.679373895772642
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 6,
+      "errors": {
+        "zero": 52.12341845232868,
+        "shift": 0,
+        "spread": 60.08580335687088
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 7,
+      "errors": {
+        "zero": 1071.0609690966612,
+        "shift": 0,
+        "spread": 2422.13171826266
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 8,
+      "errors": {
+        "zero": 530.6759607276654,
+        "shift": 0,
+        "spread": 754.1129552830771
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 9,
+      "errors": {
+        "zero": 479.6383369366106,
+        "shift": 0,
+        "spread": 869.0157753546537
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 10,
+      "errors": {
+        "zero": 10784.075710225197,
+        "shift": 0,
+        "spread": 11524.805022638602
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 11,
+      "errors": {
+        "zero": 12800.211094505861,
+        "shift": 0,
+        "spread": 11773.46629400438
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 12,
+      "errors": {
+        "zero": 8.159881316704968,
+        "shift": 0,
+        "spread": 14.051550129913949
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 13,
+      "errors": {
+        "zero": 10.951569449080125,
+        "shift": 0,
+        "spread": 24.531938504411755
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 14,
+      "errors": {
+        "zero": 409.9752619296112,
+        "shift": 0,
+        "spread": 876.4868915057841
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 15,
+      "errors": {
+        "zero": 1050373.202933211,
+        "shift": 0,
+        "spread": 36098958.996949345
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 16,
+      "errors": {
+        "zero": 15.52767324010074,
+        "shift": 0,
+        "spread": 14.92426542861449
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 17,
+      "errors": {
+        "zero": 979599276.6291989,
+        "shift": 0,
+        "spread": 3580397036.9164567
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 18,
+      "errors": {
+        "zero": 15453544956.600328,
+        "shift": 0,
+        "spread": 43615444558.73683
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 19,
+      "errors": {
+        "zero": 905.432590427316,
+        "shift": 0,
+        "spread": 7505.261695546746
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 20,
+      "errors": {
+        "zero": 3198884527.6583867,
+        "shift": 0,
+        "spread": 2435781295.1620398
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 21,
+      "errors": {
+        "zero": 2758654783.239584,
+        "shift": 0,
+        "spread": 2689835563.045065
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 22,
+      "errors": {
+        "zero": 5836970.010574599,
+        "shift": 0,
+        "spread": 293353539.11351055
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 23,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 11337.842514139735
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 24,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 567.0809261167401
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 25,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 1573.9154261716412
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 26,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 1880.2601676429476
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 27,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 4217.4449828286415
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 28,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 29271.246536347793
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 29,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 4900518168.274784
+      }
+    },
+    {
+      "dimension": 30,
+      "function_id": 30,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 338178228.14266914
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 1,
+      "errors": {
+        "zero": 17931830447.07556,
+        "shift": 0,
+        "spread": 72025984692.05743
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 2,
+      "errors": {
+        "zero": 341574543549.9499,
+        "shift": 0,
+        "spread": 826879158258.9463
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 3,
+      "errors": {
+        "zero": 240060665.04767728,
+        "shift": 0,
+        "spread": 328249644.0382543
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 4,
+      "errors": {
+        "zero": 141646.0296319965,
+        "shift": 0,
+        "spread": 289011.3614300141
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 5,
+      "errors": {
+        "zero": 21.70500571382695,
+        "shift": 0,
+        "spread": 21.649087009652476
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 6,
+      "errors": {
+        "zero": 181.43222085755713,
+        "shift": 0,
+        "spread": 200.72345504207897
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 7,
+      "errors": {
+        "zero": 3467.3696270890796,
+        "shift": 0,
+        "spread": 10224.348154255353
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 8,
+      "errors": {
+        "zero": 1767.254664593932,
+        "shift": 0,
+        "spread": 2381.7137146618375
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 9,
+      "errors": {
+        "zero": 1701.4263925961623,
+        "shift": 0,
+        "spread": 2897.5273180032896
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 10,
+      "errors": {
+        "zero": 36608.57577504782,
+        "shift": 1.0913936421275139e-10,
+        "spread": 40288.57145844628
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 11,
+      "errors": {
+        "zero": 36646.328840148126,
+        "shift": 1.0913936421275139e-10,
+        "spread": 37729.73210686859
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 12,
+      "errors": {
+        "zero": 13.7664163146369,
+        "shift": 0,
+        "spread": 9.519975488690534
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 13,
+      "errors": {
+        "zero": 10.227279990486977,
+        "shift": 0,
+        "spread": 14.783144772885635
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 14,
+      "errors": {
+        "zero": 1041.843943189118,
+        "shift": 0,
+        "spread": 2361.367989561923
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 15,
+      "errors": {
+        "zero": 60989396.74332538,
+        "shift": 0,
+        "spread": 3401472263.623326
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 16,
+      "errors": {
+        "zero": 49.72609977857428,
+        "shift": 0,
+        "spread": 50.71598324306001
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 17,
+      "errors": {
+        "zero": 3590260871.64656,
+        "shift": 0,
+        "spread": 6351172649.362009
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 18,
+      "errors": {
+        "zero": 58283016266.17135,
+        "shift": 0,
+        "spread": 92817810936.88617
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 19,
+      "errors": {
+        "zero": 15978.62520057525,
+        "shift": 0,
+        "spread": 71221.72070740613
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 20,
+      "errors": {
+        "zero": 1312810484.570747,
+        "shift": 0,
+        "spread": 362684338.22772795
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 21,
+      "errors": {
+        "zero": 1408670821.1639972,
+        "shift": 0,
+        "spread": 9247783126.551287
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 22,
+      "errors": {
+        "zero": 2167212.581118498,
+        "shift": 0,
+        "spread": 118975800.5698733
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 23,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 29356.737299717723
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 24,
+      "errors": {
+        "zero": 200,
+        "shift": 1.0913936421275139e-10,
+        "spread": 2182.089502294537
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 25,
+      "errors": {
+        "zero": 200,
+        "shift": 2.7284841053187847e-11,
+        "spread": 4291.093885913188
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 26,
+      "errors": {
+        "zero": 200,
+        "shift": 2.7284841053187847e-11,
+        "spread": 3595.3464279855543
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 27,
+      "errors": {
+        "zero": 200.00000000027285,
+        "shift": 0,
+        "spread": 19071.487687723256
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 28,
+      "errors": {
+        "zero": 200.00000000027285,
+        "shift": 0,
+        "spread": 53309.950769609524
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 29,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 28548687357.782307
+      }
+    },
+    {
+      "dimension": 100,
+      "function_id": 30,
+      "errors": {
+        "zero": 200,
+        "shift": 0,
+        "spread": 1672668896.9272668
+      }
+    }
+  ]
+}

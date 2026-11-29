@@ -1,0 +1,831 @@
+2026-03-30 16:37:15,550 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-03-30 16:37:15,550 [INFO] main: Generation 1/30
+2026-03-30 16:59:49,767 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-03-30 17:01:51,732 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-03-30 17:01:51,733 [INFO] main: Generation 1/30
+2026-03-30 17:03:30,117 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-03-30 17:30:09,931 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-03-31 14:44:54,859 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-03-31 14:44:54,946 [INFO] main: Generation 1/30
+2026-03-31 14:44:55,031 [INFO] main: Generation 2/30
+2026-03-31 14:44:55,119 [INFO] main: Generation 3/30
+2026-03-31 14:44:55,206 [INFO] main: Generation 4/30
+2026-03-31 14:44:55,291 [INFO] main: Generation 5/30
+2026-03-31 14:44:55,377 [INFO] main: Generation 6/30
+2026-03-31 14:44:55,462 [INFO] main: Generation 7/30
+2026-03-31 14:44:55,548 [INFO] main: Generation 8/30
+2026-03-31 14:44:55,632 [INFO] main: Generation 9/30
+2026-03-31 14:44:55,719 [INFO] main: Generation 10/30
+2026-03-31 14:44:55,806 [INFO] main: Generation 11/30
+2026-03-31 14:44:55,895 [INFO] main: Generation 12/30
+2026-03-31 14:44:55,981 [INFO] main: Generation 13/30
+2026-03-31 14:44:56,069 [INFO] main: Generation 14/30
+2026-03-31 14:44:56,157 [INFO] main: Generation 15/30
+2026-03-31 14:44:56,243 [INFO] main: Generation 16/30
+2026-03-31 14:44:56,330 [INFO] main: Generation 17/30
+2026-03-31 14:44:56,416 [INFO] main: Generation 18/30
+2026-03-31 14:44:56,503 [INFO] main: Generation 19/30
+2026-03-31 14:44:56,590 [INFO] main: Generation 20/30
+2026-03-31 14:44:56,676 [INFO] main: Generation 21/30
+2026-03-31 14:44:56,762 [INFO] main: Generation 22/30
+2026-03-31 14:44:56,847 [INFO] main: Generation 23/30
+2026-03-31 14:44:56,935 [INFO] main: Generation 24/30
+2026-03-31 14:44:57,021 [INFO] main: Generation 25/30
+2026-03-31 14:44:57,108 [INFO] main: Generation 26/30
+2026-03-31 14:44:57,193 [INFO] main: Generation 27/30
+2026-03-31 14:44:57,278 [INFO] main: Generation 28/30
+2026-03-31 14:44:57,365 [INFO] main: Generation 29/30
+2026-03-31 14:44:57,451 [INFO] main: Generation 30/30
+2026-03-31 14:44:57,538 [INFO] main: Initial best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-03-31 14:44:57,538 [INFO] main: === Round 1 ===
+2026-03-31 14:44:57,552 [INFO] main: Generation 1/20
+2026-04-07 16:13:42,255 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-07 16:13:42,338 [INFO] main: Generation 1/30
+2026-04-07 16:13:42,425 [INFO] main: Generation 2/30
+2026-04-07 16:13:42,511 [INFO] main: Generation 3/30
+2026-04-07 16:13:42,597 [INFO] main: Generation 4/30
+2026-04-07 16:13:42,681 [INFO] main: Generation 5/30
+2026-04-07 16:13:42,767 [INFO] main: Generation 6/30
+2026-04-07 16:13:42,852 [INFO] main: Generation 7/30
+2026-04-07 16:13:42,939 [INFO] main: Generation 8/30
+2026-04-07 16:13:43,022 [INFO] main: Generation 9/30
+2026-04-07 16:13:43,105 [INFO] main: Generation 10/30
+2026-04-07 16:13:43,190 [INFO] main: Generation 11/30
+2026-04-07 16:13:43,273 [INFO] main: Generation 12/30
+2026-04-07 16:13:43,358 [INFO] main: Generation 13/30
+2026-04-07 16:13:43,444 [INFO] main: Generation 14/30
+2026-04-07 16:13:43,529 [INFO] main: Generation 15/30
+2026-04-07 16:13:43,615 [INFO] main: Generation 16/30
+2026-04-07 16:13:43,700 [INFO] main: Generation 17/30
+2026-04-07 16:13:43,786 [INFO] main: Generation 18/30
+2026-04-07 16:13:43,873 [INFO] main: Generation 19/30
+2026-04-07 16:13:43,958 [INFO] main: Generation 20/30
+2026-04-07 16:13:44,043 [INFO] main: Generation 21/30
+2026-04-07 16:13:44,127 [INFO] main: Generation 22/30
+2026-04-07 16:13:44,213 [INFO] main: Generation 23/30
+2026-04-07 16:13:44,298 [INFO] main: Generation 24/30
+2026-04-07 16:13:44,384 [INFO] main: Generation 25/30
+2026-04-07 16:13:44,467 [INFO] main: Generation 26/30
+2026-04-07 16:13:44,551 [INFO] main: Generation 27/30
+2026-04-07 16:13:44,635 [INFO] main: Generation 28/30
+2026-04-07 16:13:44,719 [INFO] main: Generation 29/30
+2026-04-07 16:13:44,804 [INFO] main: Generation 30/30
+2026-04-07 16:13:44,891 [INFO] main: Initial best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:13:44,891 [INFO] main: === Round 1 ===
+2026-04-07 16:13:44,903 [INFO] main: Generation 1/20
+2026-04-07 16:19:45,586 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-07 16:19:45,673 [INFO] main: Generation 1/30
+2026-04-07 16:19:45,758 [INFO] main: Generation 2/30
+2026-04-07 16:19:45,844 [INFO] main: Generation 3/30
+2026-04-07 16:19:45,931 [INFO] main: Generation 4/30
+2026-04-07 16:19:46,014 [INFO] main: Generation 5/30
+2026-04-07 16:19:46,100 [INFO] main: Generation 6/30
+2026-04-07 16:19:46,184 [INFO] main: Generation 7/30
+2026-04-07 16:19:46,270 [INFO] main: Generation 8/30
+2026-04-07 16:19:46,356 [INFO] main: Generation 9/30
+2026-04-07 16:19:46,443 [INFO] main: Generation 10/30
+2026-04-07 16:19:46,528 [INFO] main: Generation 11/30
+2026-04-07 16:19:46,616 [INFO] main: Generation 12/30
+2026-04-07 16:19:46,702 [INFO] main: Generation 13/30
+2026-04-07 16:19:46,788 [INFO] main: Generation 14/30
+2026-04-07 16:19:46,874 [INFO] main: Generation 15/30
+2026-04-07 16:19:46,962 [INFO] main: Generation 16/30
+2026-04-07 16:19:47,048 [INFO] main: Generation 17/30
+2026-04-07 16:19:47,132 [INFO] main: Generation 18/30
+2026-04-07 16:19:47,220 [INFO] main: Generation 19/30
+2026-04-07 16:19:47,305 [INFO] main: Generation 20/30
+2026-04-07 16:19:47,391 [INFO] main: Generation 21/30
+2026-04-07 16:19:47,477 [INFO] main: Generation 22/30
+2026-04-07 16:19:47,567 [INFO] main: Generation 23/30
+2026-04-07 16:19:47,649 [INFO] main: Generation 24/30
+2026-04-07 16:19:47,734 [INFO] main: Generation 25/30
+2026-04-07 16:19:47,820 [INFO] main: Generation 26/30
+2026-04-07 16:19:47,906 [INFO] main: Generation 27/30
+2026-04-07 16:19:47,993 [INFO] main: Generation 28/30
+2026-04-07 16:19:48,080 [INFO] main: Generation 29/30
+2026-04-07 16:19:48,167 [INFO] main: Generation 30/30
+2026-04-07 16:19:48,252 [INFO] main: Initial best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:19:48,252 [INFO] main: === Round 1 ===
+2026-04-07 16:19:48,264 [INFO] main: Generation 1/20
+2026-04-07 16:37:28,654 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-07 16:37:28,655 [INFO] main: === Round 1 ===
+2026-04-07 16:37:28,655 [INFO] main: Initial random problem gene: [1, -1, 0, -1, 4, 3.7124631611294525, -4.489880333205805, -4.715917548805835, 4.325286390559761, 1.3896185522837623, 4.011623351730771, 4.212886320372803, 0.2922385866622337, -3.7104268090912553, 3.703520718720611, 2.8492521770266173, -4.572889666706574, -3.195733594388802, -4.391704317912602, 0.03393623570364568, -0.46646044798646713, 3.7976144629651962, -3.4351485574971283, 0.6083277464632282, 4.874432164691006, -3.93047386509523, -4.230150349682872, 3.465002589165513, 1.6952082580671952, -4.208736879876003, -3.694180637924609, -1.6135639266876356, -2.013625171586643, 0.12287272290218176, 1.2119237576987132, 4.474551854231768, -2.4997441287604993, 4.127317526211572, 4.905530129818889, 4.266032298869959, 4.037693162747013, -4.20431538576905, 3.773395564983666, -2.88829241378626, 2.083928316783749, 3.195789673457824, -4.6254976079486, 3.151233530242692, 4.9568183051703425, 3.596595259173057, -4.005201297567069, -0.9403530324092095, 4.539770692492487, -4.883388655158521, 1.0156493268566615, -0.27394470217821354, 0.4240223920695123, 1.5509123280385069, 0.022529531090166532, 1.203573301703425]
+2026-04-07 16:37:28,746 [INFO] main: Generation 1/30
+2026-04-07 16:37:28,839 [INFO] main: Generation 2/30
+2026-04-07 16:37:28,922 [INFO] main: Generation 3/30
+2026-04-07 16:37:29,008 [INFO] main: Generation 4/30
+2026-04-07 16:37:29,094 [INFO] main: Generation 5/30
+2026-04-07 16:37:29,179 [INFO] main: Generation 6/30
+2026-04-07 16:37:29,264 [INFO] main: Generation 7/30
+2026-04-07 16:37:29,352 [INFO] main: Generation 8/30
+2026-04-07 16:37:29,436 [INFO] main: Generation 9/30
+2026-04-07 16:37:29,525 [INFO] main: Generation 10/30
+2026-04-07 16:37:29,612 [INFO] main: Generation 11/30
+2026-04-07 16:37:29,698 [INFO] main: Generation 12/30
+2026-04-07 16:37:29,785 [INFO] main: Generation 13/30
+2026-04-07 16:37:29,869 [INFO] main: Generation 14/30
+2026-04-07 16:37:29,957 [INFO] main: Generation 15/30
+2026-04-07 16:37:30,043 [INFO] main: Generation 16/30
+2026-04-07 16:37:30,131 [INFO] main: Generation 17/30
+2026-04-07 16:37:30,213 [INFO] main: Generation 18/30
+2026-04-07 16:37:30,298 [INFO] main: Generation 19/30
+2026-04-07 16:38:20,906 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-07 16:38:20,906 [INFO] main: === Round 1 ===
+2026-04-07 16:38:20,906 [INFO] main: Initial random problem gene: [1, -1, 0, -1, 4, 3.7124631611294525, -4.489880333205805, -4.715917548805835, 4.325286390559761, 1.3896185522837623, 4.011623351730771, 4.212886320372803, 0.2922385866622337, -3.7104268090912553, 3.703520718720611, 2.8492521770266173, -4.572889666706574, -3.195733594388802, -4.391704317912602, 0.03393623570364568, -0.46646044798646713, 3.7976144629651962, -3.4351485574971283, 0.6083277464632282, 4.874432164691006, -3.93047386509523, -4.230150349682872, 3.465002589165513, 1.6952082580671952, -4.208736879876003, -3.694180637924609, -1.6135639266876356, -2.013625171586643, 0.12287272290218176, 1.2119237576987132, 4.474551854231768, -2.4997441287604993, 4.127317526211572, 4.905530129818889, 4.266032298869959, 4.037693162747013, -4.20431538576905, 3.773395564983666, -2.88829241378626, 2.083928316783749, 3.195789673457824, -4.6254976079486, 3.151233530242692, 4.9568183051703425, 3.596595259173057, -4.005201297567069, -0.9403530324092095, 4.539770692492487, -4.883388655158521, 1.0156493268566615, -0.27394470217821354, 0.4240223920695123, 1.5509123280385069, 0.022529531090166532, 1.203573301703425]
+2026-04-07 16:38:20,993 [INFO] main: Generation 1/30
+2026-04-07 16:38:21,079 [INFO] main: Generation 2/30
+2026-04-07 16:38:21,166 [INFO] main: Generation 3/30
+2026-04-07 16:38:21,252 [INFO] main: Generation 4/30
+2026-04-07 16:38:21,347 [INFO] main: Generation 5/30
+2026-04-07 16:38:21,432 [INFO] main: Generation 6/30
+2026-04-07 16:38:21,518 [INFO] main: Generation 7/30
+2026-04-07 16:38:21,605 [INFO] main: Generation 8/30
+2026-04-07 16:38:21,691 [INFO] main: Generation 9/30
+2026-04-07 16:38:21,779 [INFO] main: Generation 10/30
+2026-04-07 16:38:21,866 [INFO] main: Generation 11/30
+2026-04-07 16:38:21,951 [INFO] main: Generation 12/30
+2026-04-07 16:38:22,037 [INFO] main: Generation 13/30
+2026-04-07 16:38:22,121 [INFO] main: Generation 14/30
+2026-04-07 16:38:22,208 [INFO] main: Generation 15/30
+2026-04-07 16:38:22,294 [INFO] main: Generation 16/30
+2026-04-07 16:38:22,380 [INFO] main: Generation 17/30
+2026-04-07 16:38:22,467 [INFO] main: Generation 18/30
+2026-04-07 16:38:22,552 [INFO] main: Generation 19/30
+2026-04-07 16:38:22,637 [INFO] main: Generation 20/30
+2026-04-07 16:38:22,724 [INFO] main: Generation 21/30
+2026-04-07 16:38:22,809 [INFO] main: Generation 22/30
+2026-04-07 16:38:22,895 [INFO] main: Generation 23/30
+2026-04-07 16:38:22,980 [INFO] main: Generation 24/30
+2026-04-07 16:38:23,066 [INFO] main: Generation 25/30
+2026-04-07 16:38:23,151 [INFO] main: Generation 26/30
+2026-04-07 16:38:23,236 [INFO] main: Generation 27/30
+2026-04-07 16:38:23,322 [INFO] main: Generation 28/30
+2026-04-07 16:38:23,408 [INFO] main: Generation 29/30
+2026-04-07 16:38:23,494 [INFO] main: Generation 30/30
+2026-04-07 16:38:23,578 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:38:23,578 [INFO] main: === Round 2 ===
+2026-04-07 16:38:23,591 [INFO] main: Generation 1/20
+2026-04-07 16:40:54,719 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-07 16:40:54,719 [INFO] main: === Round 1 ===
+2026-04-07 16:40:54,719 [INFO] main: Initial random problem gene: [1, -1, 0, -1, 4, 3.7124631611294525, -4.489880333205805, -4.715917548805835, 4.325286390559761, 1.3896185522837623, 4.011623351730771, 4.212886320372803, 0.2922385866622337, -3.7104268090912553, 3.703520718720611, 2.8492521770266173, -4.572889666706574, -3.195733594388802, -4.391704317912602, 0.03393623570364568, -0.46646044798646713, 3.7976144629651962, -3.4351485574971283, 0.6083277464632282, 4.874432164691006, -3.93047386509523, -4.230150349682872, 3.465002589165513, 1.6952082580671952, -4.208736879876003, -3.694180637924609, -1.6135639266876356, -2.013625171586643, 0.12287272290218176, 1.2119237576987132, 4.474551854231768, -2.4997441287604993, 4.127317526211572, 4.905530129818889, 4.266032298869959, 4.037693162747013, -4.20431538576905, 3.773395564983666, -2.88829241378626, 2.083928316783749, 3.195789673457824, -4.6254976079486, 3.151233530242692, 4.9568183051703425, 3.596595259173057, -4.005201297567069, -0.9403530324092095, 4.539770692492487, -4.883388655158521, 1.0156493268566615, -0.27394470217821354, 0.4240223920695123, 1.5509123280385069, 0.022529531090166532, 1.203573301703425]
+2026-04-07 16:40:57,389 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:40:57,389 [INFO] main: === Round 2 ===
+2026-04-07 16:49:36,281 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-07 16:49:36,281 [INFO] main: === Round 1 ===
+2026-04-07 16:49:36,281 [INFO] main: Initial random problem gene: [1, -1, 0, -1, 4, 3.7124631611294525, -4.489880333205805, -4.715917548805835, 4.325286390559761, 1.3896185522837623, 4.011623351730771, 4.212886320372803, 0.2922385866622337, -3.7104268090912553, 3.703520718720611, 2.8492521770266173, -4.572889666706574, -3.195733594388802, -4.391704317912602, 0.03393623570364568, -0.46646044798646713, 3.7976144629651962, -3.4351485574971283, 0.6083277464632282, 4.874432164691006, -3.93047386509523, -4.230150349682872, 3.465002589165513, 1.6952082580671952, -4.208736879876003, -3.694180637924609, -1.6135639266876356, -2.013625171586643, 0.12287272290218176, 1.2119237576987132, 4.474551854231768, -2.4997441287604993, 4.127317526211572, 4.905530129818889, 4.266032298869959, 4.037693162747013, -4.20431538576905, 3.773395564983666, -2.88829241378626, 2.083928316783749, 3.195789673457824, -4.6254976079486, 3.151233530242692, 4.9568183051703425, 3.596595259173057, -4.005201297567069, -0.9403530324092095, 4.539770692492487, -4.883388655158521, 1.0156493268566615, -0.27394470217821354, 0.4240223920695123, 1.5509123280385069, 0.022529531090166532, 1.203573301703425]
+2026-04-07 16:49:39,004 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:49:39,004 [INFO] main: === Round 2 ===
+2026-04-07 16:49:39,246 [INFO] main: Best problem gene: [1, 4, 2, 2, -1, 3.9595744049064336, -0.34092612323011195, 0.3617959672287041, -0.7251581535686498, 3.802301154365054, 0.006956979702228416, 3.347354145873126, -4.189214516218015, -0.8600869560030855, 0.28675411093894354, -2.3079065714142777, -3.381201170365954, -0.021610831379751616, -2.8450195395775912, 0.753922575053152, -3.7128793219114256, 1.907913750429949, -2.3300135713155656, -4.088383297393618, 0.6867402878285578, 0.07436957259587906, -0.7756168105396819, 0.9125223452918014, 2.516393104955257, 4.537421197234313, 1.051096645295737, -3.766950027137883, 2.396796440835769, -0.5402735978861628, 3.388470887313419, -2.2080442096781683, 2.3101752874948014, 1.8045748940700603, 4.636260266004744, 2.4469001931556003, -4.274646024593352, 1.3540555532150789, -4.902666422477136, -1.8355313392162609, 4.0282357095993895, -4.607188093059069, 3.7774884570699143, 0.3237765968062174, 1.21287755561272, -4.270822260894725, -3.616342685916376, -4.076207512919567, -0.6098952370582458, -2.8455401006482317, -4.629609440927414, 0.819556571548425, 1.5258786949195602, 1.658784206951923, 1.0260653026070643, 1.0807809104129764]
+2026-04-07 16:49:42,752 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:49:42,752 [INFO] main: === Round 3 ===
+2026-04-07 16:49:42,924 [INFO] main: Best problem gene: [-1, 1, 1, 2, 1, -4.834625826841564, -3.6119547129804075, -2.3129166822563842, 4.9820587238719245, 2.336460106020257, 0.2979364365472179, 0.072002730311441, 4.007866605016067, -3.16905193553393, 4.189287364242988, -3.2259761661359585, 4.3437979538462645, -0.810939378005834, -3.014269981935728, -0.0105042299718896, 2.5962905564627805, -0.5992178266174664, -4.752966891348349, -1.766177090803299, 0.9812374760882534, 4.772335301980226, -2.833389969823469, -4.812914068189839, 1.058187618328958, -2.422500376418355, 3.909918029553465, 1.052754702332317, -0.28854792172180144, 2.1971374717420753, 2.496358862703988, 2.9925759770846563, -0.710262605458329, 2.074289951863369, 0.8220652744121448, 1.8557888495208053, -0.88717949538787, -3.4285141312816347, 2.159904411557174, -1.5804303811400908, -3.5864427155828382, -4.25293000543566, 4.817409478893417, -4.115756545088484, 3.4532939379802325, -1.768048301795596, 0.6434914109320653, -3.642292061287198, -0.5391751818865318, -1.782832714979091, -1.7079491060884378, 1.5116258958567057, 0.8909667620575648, 1.6177388516090092, 0.7923198437047629, -0.5432865806871665]
+2026-04-07 16:49:46,330 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:49:46,331 [INFO] main: === Round 4 ===
+2026-04-07 16:49:46,575 [INFO] main: Best problem gene: [0, 0, 4, 1, -1, -0.42825886376572697, 3.936635692620648, -2.6022975598014275, 3.2986249653216113, -3.9078817829543997, -1.2356246625757894, 1.5396443499261183, -1.141118946279315, -2.039937009381101, 4.596385859469274, 4.506965594309275, 1.7284050032686968, 0.2298599311338254, 4.225780007943692, 0.06372251840084786, -0.21644456314263838, 1.1294514897906431, -3.368961093541486, -1.9456033755637527, -2.4347295380187672, -2.2055435018427594, -1.8944069225972382, -0.9305021264352034, 3.3014660367593898, 4.622927321824271, -2.3041180834092447, 0.8938291179634898, -2.4988178176624674, -1.2030015241296823, -0.9289875774431389, -0.2812852824640526, -1.3080021283952004, -1.0213413199016097, 4.812262612302543, 1.8364125648949994, 3.4065576831100906, -0.24975916967104883, 2.1305315193569, -4.6475515447804705, 3.4472878774273124, -0.18420532230516962, 3.5659642602559103, -1.2953994446223471, -0.5819450463603921, 1.3870824087212217, -1.6787556501735201, -0.1811271675685262, 4.38077611969738, -1.7277359845979214, -4.46555587009431, 0.9824682553032638, -1.175479824926628, 1.0523875566661594, 1.778993923955773, 0.3944487275560231]
+2026-04-07 16:49:49,697 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:49:49,697 [INFO] main: === Round 5 ===
+2026-04-07 16:49:49,943 [INFO] main: Best problem gene: [2, 1, 1, 1, -1, 4.18518105039038, -4.698642365273561, -2.1536828968190957, 2.739749777175364, -0.22631363183032427, -0.8254755230931368, 3.9812556969459987, 0.6961568460402656, 0.16054450189906078, 4.0038627654242305, -2.646640277698169, 3.6347894910918317, 1.9283957616244427, 3.108407712998119, 1.774541206699432, 2.3248985269672504, 1.8460701324689586, 2.227659578230271, -3.1085729499743286, 3.990758381039342, -4.2046913733376385, 4.318150636886241, -1.39900219434797, -4.004404632878808, 1.0720011201474398, -1.5690651077985884, 3.732104399881976, 1.483057799994162, -0.3402658350307233, -4.372756199541355, 4.187002586203093, -0.1611069221792194, -1.35919312389988, -3.6338443341086535, -1.9213578484251483, -0.4948830868377998, -0.29304401438985295, -0.21591852482410623, -0.8615994576622121, 2.3856560316334, 0.632136894006595, 2.684127212745767, 2.5439471637223567, -2.4306095523776285, 1.1823582018671166, -1.2643403591728464, 0.09631564670122028, 3.5701854933753996, -2.527729925680986, 0.7736634412272796, -1.6342844391467173, 1.8259847069750315, 0.5320853558180536, 0.30116284505177626, -1.1689615067157053]
+2026-04-07 16:49:53,368 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:49:53,368 [INFO] main: Adversarial co-evolution completed
+2026-04-07 16:51:03,527 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-07 16:51:03,527 [INFO] main: === Round 1 ===
+2026-04-07 16:51:03,527 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-07 16:51:06,234 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:51:06,234 [INFO] main: === Round 2 ===
+2026-04-07 16:51:06,479 [INFO] main: Best problem gene (functions): [1, 4, 2, 2, -1]
+2026-04-07 16:51:09,984 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:51:09,984 [INFO] main: === Round 3 ===
+2026-04-07 16:51:10,159 [INFO] main: Best problem gene (functions): [-1, 1, 1, 2, 1]
+2026-04-07 16:51:13,638 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:51:13,638 [INFO] main: === Round 4 ===
+2026-04-07 16:51:13,882 [INFO] main: Best problem gene (functions): [0, 0, 4, 1, -1]
+2026-04-07 16:51:16,986 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:51:16,986 [INFO] main: === Round 5 ===
+2026-04-07 16:51:17,242 [INFO] main: Best problem gene (functions): [2, 1, 1, 1, -1]
+2026-04-07 16:51:20,696 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 16:51:20,696 [INFO] main: Adversarial co-evolution completed
+2026-04-07 17:55:52,794 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-07 17:55:52,795 [INFO] main: === Round 1 ===
+2026-04-07 17:55:52,795 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-07 17:55:55,515 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 17:55:55,516 [INFO] main: === Round 2 ===
+2026-04-07 17:55:55,763 [INFO] main: Best problem gene (functions): [1, 4, 2, 2, -1]
+2026-04-07 17:55:59,284 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 17:55:59,284 [INFO] main: === Round 3 ===
+2026-04-07 17:55:59,468 [INFO] main: Best problem gene (functions): [-1, 1, 1, 2, 1]
+2026-04-07 17:57:59,164 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-07 17:57:59,165 [INFO] main: === Round 1 ===
+2026-04-07 17:57:59,165 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-07 17:58:01,833 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 17:58:01,833 [INFO] main: === Round 2 ===
+2026-04-07 17:58:02,075 [INFO] main: Best problem gene (functions): [1, 4, 2, 2, -1]
+2026-04-07 17:58:05,547 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 17:58:05,548 [INFO] main: === Round 3 ===
+2026-04-07 17:58:05,716 [INFO] main: Best problem gene (functions): [-1, 1, 1, 2, 1]
+2026-04-07 17:58:09,114 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 17:58:09,114 [INFO] main: === Round 4 ===
+2026-04-07 17:58:09,356 [INFO] main: Best problem gene (functions): [0, 0, 4, 1, -1]
+2026-04-07 17:58:12,419 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 1, 6, 2, 2, 1, 1]
+2026-04-07 17:58:12,419 [INFO] main: === Round 5 ===
+2026-04-07 17:58:12,667 [INFO] main: Best problem gene (functions): [2, 1, 1, 1, -1]
+2026-04-09 14:39:03,561 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-09 14:39:03,561 [INFO] main: === Round 1 ===
+2026-04-09 14:39:03,562 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-09 14:39:15,693 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-09 14:39:15,694 [INFO] main: === Round 1 ===
+2026-04-09 14:39:15,694 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-09 15:03:10,979 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-09 15:03:10,979 [INFO] main: === Round 1 ===
+2026-04-09 15:03:10,979 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-09 15:29:09,485 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-09 15:29:09,485 [INFO] main: === Round 1 ===
+2026-04-09 15:29:09,485 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-09 17:32:17,729 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-09 17:32:17,729 [INFO] main: === Round 1 ===
+2026-04-09 17:32:17,729 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-09 17:42:56,489 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-09 17:42:56,489 [INFO] main: === Round 1 ===
+2026-04-09 17:42:56,490 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-09 17:47:52,928 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-09 17:47:52,928 [INFO] main: === Round 1 ===
+2026-04-09 17:47:52,929 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-09 17:48:45,725 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-09 17:48:45,725 [INFO] main: === Round 1 ===
+2026-04-09 17:48:45,725 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-09 17:49:02,573 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-09 17:49:02,573 [INFO] main: === Round 1 ===
+2026-04-09 17:49:02,573 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-09 17:53:00,739 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-09 17:53:00,740 [INFO] main: === Round 1 ===
+2026-04-09 17:53:00,740 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-09 17:53:42,530 [INFO] main: Best solver gene: [0, 3, 2, 2, 6, 6, 5, 3.789976861345225, 2, 1, 4]
+2026-04-09 17:53:42,531 [INFO] main: === Round 2 ===
+2026-04-09 17:54:21,813 [INFO] main: Best problem gene (functions): [2, 4, 1, 1, 1]
+2026-04-10 15:12:37,023 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-10 15:12:37,023 [INFO] main: === Round 1 ===
+2026-04-10 15:12:37,023 [INFO] main: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-10 15:13:19,179 [INFO] main: Best solver gene: [0, 3, 2, 2, 6, 6, 2, 3, 2, 1, 4]
+2026-04-10 15:13:19,179 [INFO] main: === Round 2 ===
+2026-04-10 15:13:48,057 [INFO] main: Best problem gene (functions): [-1, -1, 2, -1, 3]
+2026-04-10 15:14:12,382 [INFO] main: Best solver gene: [0, 3, 2, 2, 6, 6, 3, 3, 2, 1, 4]
+2026-04-10 15:14:12,382 [INFO] main: === Round 3 ===
+2026-04-10 15:14:54,082 [INFO] main: Best problem gene (functions): [4, 4, 1, 2, 1]
+2026-04-10 15:15:46,508 [INFO] main: Best solver gene: [0, 3, 2, 2, 6, 6, 3, 3, 2, 1, 4]
+2026-04-10 15:15:46,508 [INFO] main: === Round 4 ===
+2026-04-10 15:16:41,261 [INFO] main: Best problem gene (functions): [0, 2, 3, 4, 3]
+2026-04-10 15:17:36,999 [INFO] main: Best solver gene: [0, 3, 2, 2, 6, 6, 3, 3, 2, 1, 4]
+2026-04-10 15:17:36,999 [INFO] main: === Round 5 ===
+2026-04-10 15:18:25,814 [INFO] main: Best problem gene (functions): [0, 2, 1, 3, 0]
+2026-04-10 15:19:11,721 [INFO] main: Best solver gene: [0, 3, 2, 2, 6, 6, 3, 3, 2, 1, 4]
+2026-04-10 15:19:11,722 [INFO] main: Adversarial co-evolution completed
+2026-04-14 13:47:45,351 [INFO] main: Start adversarial co-evolution for 3 rounds
+2026-04-14 13:47:45,352 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-14 13:47:45,352 [INFO] main: === Round 1 ===
+2026-04-14 13:47:45,352 [INFO] main: Currently Optimizing: Problem
+2026-04-14 13:47:58,100 [INFO] main: Start adversarial co-evolution for 3 rounds
+2026-04-14 13:47:58,100 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-14 13:47:58,100 [INFO] main: === Round 1 ===
+2026-04-14 13:47:58,100 [INFO] main: Currently Optimizing: Problem
+2026-04-14 13:50:29,318 [INFO] main: Start adversarial co-evolution for 3 rounds
+2026-04-14 13:50:29,319 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-14 13:50:29,319 [INFO] main: === Round 1 ===
+2026-04-14 13:50:29,319 [INFO] main: Currently Optimizing: Problem
+2026-04-14 13:51:31,036 [INFO] main: Best problem gene (functions): [1, 1, 2, 2, 2]
+2026-04-14 13:51:31,036 [INFO] main: Currently Optimizing: Solver
+2026-04-14 14:05:30,205 [INFO] main: Start adversarial co-evolution for 3 rounds
+2026-04-14 14:05:30,207 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-14 14:05:30,207 [INFO] main: === Round 1 ===
+2026-04-14 14:05:30,207 [INFO] main: Currently Optimizing: Problem
+2026-04-14 14:06:35,827 [INFO] main: Best problem gene (functions): [1, 1, 2, 2, 2]
+2026-04-14 14:06:35,827 [INFO] main: Currently Optimizing: Solver
+2026-04-14 14:07:42,865 [INFO] main: Best solver gene: [0, 2, 2, 1, 4, 3, 4, 3, 3, 2, 1]
+2026-04-14 14:07:42,869 [INFO] main: === Round 2 ===
+2026-04-14 14:07:42,869 [INFO] main: Currently Optimizing: Problem
+2026-04-14 14:08:32,188 [INFO] main: Best problem gene (functions): [1, 1, 2, 2, 2]
+2026-04-14 14:08:32,188 [INFO] main: Currently Optimizing: Solver
+2026-04-14 14:09:19,233 [INFO] main: Best solver gene: [0, 2, 2, 1, 4, 3, 4, 3, 3, 2, 1]
+2026-04-14 14:09:19,238 [INFO] main: === Round 3 ===
+2026-04-14 14:09:19,238 [INFO] main: Currently Optimizing: Problem
+2026-04-14 14:10:11,265 [INFO] main: Best problem gene (functions): [1, 1, 2, 2, 2]
+2026-04-14 14:10:11,266 [INFO] main: Currently Optimizing: Solver
+2026-04-14 14:10:57,981 [INFO] main: Best solver gene: [0, 2, 2, 1, 4, 3, 4, 3, 3, 2, 1]
+2026-04-14 14:10:57,986 [INFO] main: Adversarial co-evolution completed
+2026-04-14 14:11:44,503 [INFO] main: Start adversarial co-evolution for 3 rounds
+2026-04-14 14:11:44,505 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-14 14:11:44,506 [INFO] main: === Round 1 ===
+2026-04-14 14:11:44,506 [INFO] main: Currently Optimizing: Problem
+2026-04-14 14:12:49,692 [INFO] main: Best problem gene (functions): [1, 1, 2, 2, 2]
+2026-04-14 14:12:49,692 [INFO] main: Currently Optimizing: Solver
+2026-04-14 14:13:56,371 [INFO] main: Best solver gene: [0, 2, 2, 1, 4, 3, 4, 3, 3, 2, 1]
+2026-04-14 14:13:56,374 [INFO] main: === Round 2 ===
+2026-04-14 14:13:56,374 [INFO] main: Currently Optimizing: Problem
+2026-04-14 14:14:45,615 [INFO] main: Best problem gene (functions): [1, 1, 2, 2, 2]
+2026-04-14 14:14:45,615 [INFO] main: Currently Optimizing: Solver
+2026-04-14 14:15:32,219 [INFO] main: Best solver gene: [0, 2, 2, 1, 4, 3, 4, 3, 3, 2, 1]
+2026-04-14 14:15:32,224 [INFO] main: === Round 3 ===
+2026-04-14 14:15:32,224 [INFO] main: Currently Optimizing: Problem
+2026-04-14 14:16:23,981 [INFO] main: Best problem gene (functions): [1, 1, 2, 2, 2]
+2026-04-14 14:16:23,981 [INFO] main: Currently Optimizing: Solver
+2026-04-14 14:17:10,649 [INFO] main: Best solver gene: [0, 2, 2, 1, 4, 3, 4, 3, 3, 2, 1]
+2026-04-14 14:17:10,654 [INFO] main: Adversarial co-evolution completed
+2026-04-14 17:16:18,837 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-14 17:16:18,838 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-14 17:16:18,839 [INFO] main: === Round 1 ===
+2026-04-14 17:16:18,839 [INFO] main: Currently Optimizing: Problem
+2026-04-14 17:17:19,673 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-14 17:17:19,674 [INFO] main: Currently Optimizing: Solver
+2026-04-16 17:20:06,059 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-16 17:20:06,060 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-16 17:20:06,060 [INFO] main: === Round 1 ===
+2026-04-16 17:20:06,060 [INFO] main: Currently Optimizing: Problem
+2026-04-16 17:21:06,801 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-16 17:21:06,802 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-16 17:21:06,803 [INFO] main: === Round 1 ===
+2026-04-16 17:21:06,803 [INFO] main: Currently Optimizing: Problem
+2026-04-16 17:24:19,640 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-16 17:24:19,640 [INFO] main: Currently Optimizing: Solver
+2026-04-16 17:28:36,781 [INFO] main: Best solver gene: [0, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-16 17:28:36,785 [INFO] main: === Round 2 ===
+2026-04-16 17:28:36,785 [INFO] main: Currently Optimizing: Problem
+2026-04-16 17:30:38,435 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-16 17:30:38,435 [INFO] main: Currently Optimizing: Solver
+2026-04-16 17:33:29,285 [INFO] main: Best solver gene: [0, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-16 17:33:29,290 [INFO] main: === Round 3 ===
+2026-04-16 17:33:29,290 [INFO] main: Currently Optimizing: Problem
+2026-04-16 17:36:33,647 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-16 17:36:33,647 [INFO] main: Currently Optimizing: Solver
+2026-04-16 17:44:27,623 [INFO] main: Best solver gene: [1, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-16 17:44:27,635 [INFO] main: === Round 4 ===
+2026-04-16 17:44:27,635 [INFO] main: Currently Optimizing: Problem
+2026-04-16 17:50:20,609 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-16 17:50:20,611 [INFO] main: Currently Optimizing: Solver
+2026-04-16 17:58:39,716 [INFO] main: Best solver gene: [1, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-16 17:58:39,733 [INFO] main: === Round 5 ===
+2026-04-16 17:58:39,733 [INFO] main: Currently Optimizing: Problem
+2026-04-16 18:04:34,998 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-16 18:04:34,999 [INFO] main: Currently Optimizing: Solver
+2026-04-16 18:12:43,588 [INFO] main: Best solver gene: [1, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-16 18:12:43,598 [INFO] main: Adversarial co-evolution completed
+2026-04-27 10:18:29,530 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-27 10:18:29,531 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 10:18:29,531 [INFO] main: === Round 1 ===
+2026-04-27 10:18:29,532 [INFO] main: Currently Optimizing: Problem
+2026-04-27 10:42:03,632 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-27 10:42:03,633 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 10:42:03,633 [INFO] main: === Round 1 ===
+2026-04-27 10:42:03,633 [INFO] main: Currently Optimizing: Problem
+2026-04-27 11:29:54,280 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-27 11:29:54,281 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 11:29:54,281 [INFO] main: === Round 1 ===
+2026-04-27 11:29:54,281 [INFO] main: Currently Optimizing: Problem
+2026-04-27 11:33:11,374 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-27 11:33:11,375 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 11:33:11,375 [INFO] main: === Round 1 ===
+2026-04-27 11:33:11,375 [INFO] main: Currently Optimizing: Problem
+2026-04-27 11:38:02,498 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-27 11:38:02,499 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 11:38:02,499 [INFO] main: === Round 1 ===
+2026-04-27 11:38:02,499 [INFO] main: Currently Optimizing: Problem
+2026-04-27 11:39:04,606 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-27 11:39:04,607 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 11:39:04,607 [INFO] main: === Round 1 ===
+2026-04-27 11:39:04,607 [INFO] main: Currently Optimizing: Problem
+2026-04-27 11:41:30,216 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-27 11:41:30,216 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 11:41:30,216 [INFO] main: === Round 1 ===
+2026-04-27 11:41:30,216 [INFO] main: Currently Optimizing: Problem
+2026-04-27 13:55:19,078 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-04-27 13:55:19,080 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 13:55:19,080 [INFO] main: === Round 1 ===
+2026-04-27 13:55:19,080 [INFO] main: Currently Optimizing: Problem
+2026-04-27 13:55:53,928 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-27 13:55:53,928 [INFO] main: Currently Optimizing: Solver
+2026-04-27 13:56:24,993 [WARNING] main: 
+[KeyboardInterrupt] User aborted the process. Terminating parallel workers forcefully...
+2026-04-27 13:56:39,545 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-27 13:56:39,546 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 13:56:39,546 [INFO] main: === Round 1 ===
+2026-04-27 13:56:39,546 [INFO] main: Currently Optimizing: Problem
+2026-04-27 13:57:26,915 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-27 13:57:26,915 [INFO] main: Currently Optimizing: Solver
+2026-04-27 13:58:24,170 [INFO] main: Best solver gene: [2, 3, 2, 2, 5, 4, 2, 2, 1, 1, 5]
+2026-04-27 13:58:24,173 [INFO] main: === Round 2 ===
+2026-04-27 13:58:24,173 [INFO] main: Currently Optimizing: Problem
+2026-04-27 13:58:58,532 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-27 13:58:58,532 [INFO] main: Currently Optimizing: Solver
+2026-04-27 13:59:43,547 [INFO] main: Best solver gene: [2, 3, 2, 2, 5, 4, 2, 2, 1, 1, 5]
+2026-04-27 13:59:43,554 [INFO] main: Adversarial co-evolution completed
+2026-04-27 14:01:18,913 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-27 14:01:18,915 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 14:01:18,915 [INFO] main: === Round 1 ===
+2026-04-27 14:01:18,915 [INFO] main: Currently Optimizing: Problem
+2026-04-27 14:01:41,774 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-27 14:01:41,774 [INFO] main: Currently Optimizing: Solver
+2026-04-27 14:02:08,257 [INFO] main: Best solver gene: [0, 3, 2, 1, 5, 4, 2, 2, 1, 1, 5]
+2026-04-27 14:02:08,259 [INFO] main: === Round 2 ===
+2026-04-27 14:02:08,260 [INFO] main: Currently Optimizing: Problem
+2026-04-27 14:02:23,022 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-27 14:02:23,022 [INFO] main: Currently Optimizing: Solver
+2026-04-27 14:02:42,356 [INFO] main: Best solver gene: [0, 3, 2, 1, 5, 4, 2, 2, 1, 1, 5]
+2026-04-27 14:02:42,362 [INFO] main: Adversarial co-evolution completed
+2026-04-27 17:42:39,210 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-27 17:42:39,212 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 17:42:39,212 [INFO] main: === Round 1 ===
+2026-04-27 17:42:39,213 [INFO] main: Currently Optimizing: Problem
+2026-04-27 17:43:05,682 [WARNING] main: 
+[KeyboardInterrupt] User aborted the process. Terminating parallel workers forcefully...
+2026-04-27 20:26:23,628 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-27 20:26:23,630 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-27 20:26:23,630 [INFO] main: === Round 1 ===
+2026-04-27 20:26:23,630 [INFO] main: Currently Optimizing: Problem
+2026-04-27 20:29:29,748 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-27 20:29:29,748 [INFO] main: Currently Optimizing: Solver
+2026-04-27 20:40:28,714 [INFO] main: Best solver gene: [0, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-27 20:40:28,722 [INFO] main: === Round 2 ===
+2026-04-27 20:40:28,723 [INFO] main: Currently Optimizing: Problem
+2026-04-27 20:46:47,397 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-27 20:46:47,398 [INFO] main: Currently Optimizing: Solver
+2026-04-27 20:55:45,698 [INFO] main: Best solver gene: [0, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-27 20:55:45,709 [INFO] main: Adversarial co-evolution completed
+2026-04-28 15:19:59,370 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-28 15:19:59,371 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-28 15:19:59,371 [INFO] main: === Round 1 ===
+2026-04-28 15:19:59,371 [INFO] main: Currently Optimizing: Problem
+2026-04-28 15:20:05,493 [WARNING] main: 
+[KeyboardInterrupt] User aborted the process. Terminating parallel workers forcefully...
+2026-04-28 15:20:08,805 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-28 15:20:08,807 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-28 15:20:08,807 [INFO] main: === Round 1 ===
+2026-04-28 15:20:08,807 [INFO] main: Currently Optimizing: Problem
+2026-04-28 15:27:55,905 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-28 15:27:55,906 [INFO] main: Currently Optimizing: Solver
+2026-04-28 15:39:55,518 [INFO] main: Best solver gene: [0, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-28 15:39:55,526 [INFO] main: === Round 2 ===
+2026-04-28 15:39:55,526 [INFO] main: Currently Optimizing: Problem
+2026-04-28 15:43:26,311 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-28 15:43:26,311 [INFO] main: Currently Optimizing: Solver
+2026-04-28 15:46:18,666 [INFO] main: Best solver gene: [0, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-28 15:46:18,671 [INFO] main: Adversarial co-evolution completed
+2026-04-29 14:14:42,693 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 14:14:42,694 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-29 14:14:42,694 [INFO] main: === Round 1 ===
+2026-04-29 14:14:42,694 [INFO] main: Currently Optimizing: Problem
+2026-04-29 14:17:46,103 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-29 14:17:46,103 [INFO] main: Currently Optimizing: Solver
+2026-04-29 14:21:36,783 [INFO] main: Best solver gene: [0, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-29 14:21:36,787 [INFO] main: === Round 2 ===
+2026-04-29 14:21:36,787 [INFO] main: Currently Optimizing: Problem
+2026-04-29 14:23:36,833 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-29 14:23:36,833 [INFO] main: Currently Optimizing: Solver
+2026-04-29 14:26:26,568 [INFO] main: Best solver gene: [0, 2, 1, 1, 4, 3, 2, 1, 2, 4, 5]
+2026-04-29 14:26:26,573 [INFO] main: Adversarial co-evolution completed
+2026-04-29 14:31:14,116 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 14:31:14,118 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-29 14:31:14,118 [INFO] main: === Round 1 ===
+2026-04-29 14:31:14,119 [INFO] main: Currently Optimizing: Problem
+2026-04-29 14:31:37,205 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-29 14:31:37,205 [INFO] main: Currently Optimizing: Solver
+2026-04-29 14:32:06,852 [INFO] main: Best solver gene: [0, 2, 2, 1, 3, 1, 2, 2, 3, 1, 4]
+2026-04-29 14:32:06,854 [INFO] main: === Round 2 ===
+2026-04-29 14:32:06,854 [INFO] main: Currently Optimizing: Problem
+2026-04-29 14:32:21,471 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-29 14:32:21,472 [INFO] main: Currently Optimizing: Solver
+2026-04-29 14:32:43,682 [INFO] main: Best solver gene: [1, 1, 2, 0, 5, 1, 3, 1, 3, 1, 4]
+2026-04-29 14:32:43,688 [INFO] main: Adversarial co-evolution completed
+2026-04-29 14:34:21,503 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 14:34:21,505 [INFO] main: Initial random solver gene: [1, 3, 2, 0, 4, 1, 3, 2, 2, 4, 5]
+2026-04-29 14:34:21,506 [INFO] main: === Round 1 ===
+2026-04-29 14:34:21,506 [INFO] main: Currently Optimizing: Problem
+2026-04-29 14:34:46,342 [INFO] main: Best problem gene (functions): [3, -1, 3, 0, 0]
+2026-04-29 14:34:46,342 [INFO] main: Currently Optimizing: Solver
+2026-04-29 14:35:07,017 [INFO] main: Best solver gene: [1, 3, 2, 1, 1, 3, 2, 2, 3, 3, 3]
+2026-04-29 14:35:07,021 [INFO] main: === Round 2 ===
+2026-04-29 14:35:07,021 [INFO] main: Currently Optimizing: Problem
+2026-04-29 14:35:24,454 [INFO] main: Best problem gene (functions): [3, -1, 3, 0, 0]
+2026-04-29 14:35:24,454 [INFO] main: Currently Optimizing: Solver
+2026-04-29 14:35:39,667 [INFO] main: Best solver gene: [1, 1, 2, 1, 1, 3, 2, 2, 2, 2, 3]
+2026-04-29 14:35:39,672 [INFO] main: Adversarial co-evolution completed
+2026-04-29 14:39:17,132 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 14:39:17,133 [INFO] main: Initial random solver gene: [1, 3, 2, 0, 4, 1, 3, 2, 2, 4, 5]
+2026-04-29 14:39:17,133 [INFO] main: === Round 1 ===
+2026-04-29 14:39:17,133 [INFO] main: Currently Optimizing: Problem
+2026-04-29 14:39:35,758 [INFO] main: Best problem gene (functions): [3, -1, 3, 0, 0]
+2026-04-29 14:39:35,758 [INFO] main: Currently Optimizing: Solver
+2026-04-29 14:39:51,420 [INFO] main: Best solver gene: [1, 3, 2, 1, 1, 3, 2, 2, 3, 3, 3]
+2026-04-29 14:39:51,424 [INFO] main: === Round 2 ===
+2026-04-29 14:39:51,424 [INFO] main: Currently Optimizing: Problem
+2026-04-29 14:40:04,195 [INFO] main: Best problem gene (functions): [3, -1, 3, 0, 0]
+2026-04-29 14:40:04,195 [INFO] main: Currently Optimizing: Solver
+2026-04-29 14:40:15,708 [INFO] main: Best solver gene: [1, 3, 2, 1, 1, 3, 2, 2, 2, 2, 3]
+2026-04-29 14:40:15,713 [INFO] main: Adversarial co-evolution completed
+2026-04-29 15:06:50,235 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 15:06:50,238 [INFO] main: Initial random solver gene: [1, 3, 2, 0, 4, 1, 3, 2, 2, 4, 5]
+2026-04-29 15:06:50,239 [INFO] main: === Round 1 ===
+2026-04-29 15:06:50,239 [INFO] main: Currently Optimizing: Problem
+2026-04-29 15:07:01,772 [INFO] main: Best problem gene (functions): [3, -1, 3, 0, 0]
+2026-04-29 15:07:01,772 [INFO] main: Currently Optimizing: Solver
+2026-04-29 15:07:04,663 [INFO] main: Best solver gene: [1, 3, 2, 1, 1, 3, 2, 2, 3, 3, 3]
+2026-04-29 15:07:04,667 [INFO] main: === Round 2 ===
+2026-04-29 15:07:04,667 [INFO] main: Currently Optimizing: Problem
+2026-04-29 15:07:06,704 [INFO] main: Best problem gene (functions): [3, -1, 3, 0, 0]
+2026-04-29 15:07:06,704 [INFO] main: Currently Optimizing: Solver
+2026-04-29 15:07:08,861 [INFO] main: Best solver gene: [1, 3, 2, 1, 1, 3, 2, 2, 2, 3, 3]
+2026-04-29 15:07:08,866 [INFO] main: Adversarial co-evolution completed
+2026-04-29 15:07:11,650 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 15:07:11,651 [INFO] main: Initial random solver gene: [1, 3, 2, 0, 4, 1, 3, 2, 2, 4, 5]
+2026-04-29 15:07:11,651 [INFO] main: === Round 1 ===
+2026-04-29 15:07:11,651 [INFO] main: Currently Optimizing: Problem
+2026-04-29 15:07:23,292 [INFO] main: Best problem gene (functions): [3, -1, 3, 0, 0]
+2026-04-29 15:07:23,292 [INFO] main: Currently Optimizing: Solver
+2026-04-29 15:07:26,234 [INFO] main: Best solver gene: [1, 3, 2, 1, 1, 3, 2, 2, 3, 3, 3]
+2026-04-29 15:07:26,238 [INFO] main: === Round 2 ===
+2026-04-29 15:07:26,238 [INFO] main: Currently Optimizing: Problem
+2026-04-29 15:07:28,247 [INFO] main: Best problem gene (functions): [3, -1, 3, 0, 0]
+2026-04-29 15:07:28,247 [INFO] main: Currently Optimizing: Solver
+2026-04-29 15:07:30,435 [INFO] main: Best solver gene: [1, 3, 2, 1, 1, 3, 2, 2, 2, 3, 3]
+2026-04-29 15:07:30,441 [INFO] main: Adversarial co-evolution completed
+2026-04-29 15:10:59,162 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 15:10:59,164 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-29 15:10:59,164 [INFO] main: === Round 1 ===
+2026-04-29 15:10:59,164 [INFO] main: Currently Optimizing: Problem
+2026-04-29 15:11:11,177 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-29 15:11:11,177 [INFO] main: Currently Optimizing: Solver
+2026-04-29 15:11:16,076 [INFO] main: Best solver gene: [0, 2, 2, 1, 3, 1, 2, 2, 3, 1, 4]
+2026-04-29 15:11:16,079 [INFO] main: === Round 2 ===
+2026-04-29 15:11:16,079 [INFO] main: Currently Optimizing: Problem
+2026-04-29 15:11:17,932 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 3]
+2026-04-29 15:11:17,932 [INFO] main: Currently Optimizing: Solver
+2026-04-29 15:11:21,430 [INFO] main: Best solver gene: [1, 2, 2, 1, 5, 6, 3, 1, 3, 1, 4]
+2026-04-29 15:11:21,437 [INFO] main: Adversarial co-evolution completed
+2026-04-29 15:11:31,225 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 15:11:31,227 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-04-29 15:11:31,227 [INFO] main: === Round 1 ===
+2026-04-29 15:11:31,227 [INFO] main: Currently Optimizing: Problem
+2026-04-29 15:11:42,222 [INFO] main: Best problem gene (functions): [2, 1, 3, 4, 0]
+2026-04-29 15:11:42,222 [INFO] main: Currently Optimizing: Solver
+2026-04-29 15:11:45,947 [INFO] main: Best solver gene: [2, 3, 2, 0, 2, 4, 4, 3, 1, 2, 5]
+2026-04-29 15:11:45,950 [INFO] main: === Round 2 ===
+2026-04-29 15:11:45,950 [INFO] main: Currently Optimizing: Problem
+2026-04-29 15:11:48,414 [INFO] main: Best problem gene (functions): [2, 1, 3, 4, 0]
+2026-04-29 15:11:48,415 [INFO] main: Currently Optimizing: Solver
+2026-04-29 15:11:50,913 [INFO] main: Best solver gene: [2, 3, 2, 0, 2, 4, 4, 3, 1, 2, 5]
+2026-04-29 15:11:50,919 [INFO] main: Adversarial co-evolution completed
+2026-04-29 15:38:14,027 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 15:38:14,030 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-04-29 15:38:14,030 [INFO] main: === Round 1 ===
+2026-04-29 15:38:14,030 [INFO] main: Currently Optimizing: Problem
+2026-04-29 15:38:54,150 [INFO] main: Best problem gene (functions): [4, 4, 4, 0, 3]
+2026-04-29 15:38:54,150 [INFO] main: Currently Optimizing: Solver
+2026-04-29 15:39:24,626 [INFO] main: Best solver gene: [0, 4, 2, 2, 2, 4, 2, 3, 1, 2, 5]
+2026-04-29 15:39:24,659 [INFO] main: === Round 2 ===
+2026-04-29 15:39:24,659 [INFO] main: Currently Optimizing: Problem
+2026-04-29 15:39:46,496 [INFO] main: Best problem gene (functions): [4, 4, 4, 0, 3]
+2026-04-29 15:39:46,496 [INFO] main: Currently Optimizing: Solver
+2026-04-29 15:40:12,059 [INFO] main: Best solver gene: [0, 4, 2, 2, 2, 4, 2, 3, 1, 2, 5]
+2026-04-29 15:40:12,126 [INFO] main: Adversarial co-evolution completed
+2026-04-29 16:01:39,408 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 16:01:39,409 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-04-29 16:01:39,409 [INFO] main: === Round 1 ===
+2026-04-29 16:01:39,409 [INFO] main: Currently Optimizing: Problem
+2026-04-29 16:10:12,293 [INFO] main: Best problem gene (functions): [-1, -1, -1, 1, 3]
+2026-04-29 16:10:12,293 [INFO] main: Currently Optimizing: Solver
+2026-04-29 16:19:33,800 [INFO] main: Best solver gene: [1, 2, 1, 1, 6, 2, 2, 1, 2, 2, 5]
+2026-04-29 16:19:34,019 [INFO] main: === Round 2 ===
+2026-04-29 16:19:34,019 [INFO] main: Currently Optimizing: Problem
+2026-04-29 16:32:30,692 [INFO] main: Best problem gene (functions): [-1, -1, -1, 1, 3]
+2026-04-29 16:32:30,692 [INFO] main: Currently Optimizing: Solver
+2026-04-29 16:44:35,842 [INFO] main: Best solver gene: [1, 4, 1, 1, 6, 5, 2, 1, 2, 4, 4]
+2026-04-29 16:44:36,258 [INFO] main: Adversarial co-evolution completed
+2026-04-29 17:16:16,184 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 17:16:16,186 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-04-29 17:16:16,186 [INFO] main: === Round 1 ===
+2026-04-29 17:16:16,186 [INFO] main: Currently Optimizing: Problem
+2026-04-29 17:16:56,720 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-04-29 17:16:56,722 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-04-29 17:16:56,722 [INFO] main: === Round 1 ===
+2026-04-29 17:16:56,722 [INFO] main: Currently Optimizing: Problem
+2026-04-29 17:17:56,058 [INFO] main: Best problem gene (functions): [4, 3, 1, 1, 4]
+2026-04-29 17:17:56,058 [INFO] main: Currently Optimizing: Solver
+2026-04-29 17:18:56,222 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 5, 2, 1, 3, 2, 2]
+2026-04-29 17:18:56,238 [INFO] main: === Round 2 ===
+2026-04-29 17:18:56,238 [INFO] main: Currently Optimizing: Problem
+2026-04-29 17:19:36,829 [INFO] main: Best problem gene (functions): [4, 3, 1, 1, 4]
+2026-04-29 17:19:36,829 [INFO] main: Currently Optimizing: Solver
+2026-04-29 17:20:20,654 [INFO] main: Best solver gene: [2, 1, 2, 1, 5, 5, 2, 1, 3, 2, 2]
+2026-04-29 17:20:20,671 [INFO] main: Adversarial co-evolution completed
+2026-05-03 06:19:45,282 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-05-03 06:19:45,285 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-05-03 06:19:45,285 [INFO] main: === Round 1 ===
+2026-05-03 06:19:45,285 [INFO] main: Currently Optimizing: Problem
+2026-05-03 06:33:02,448 [INFO] main: Best problem gene (functions): [-1, -1, -1, 1, 3]
+2026-05-03 06:33:02,449 [INFO] main: Currently Optimizing: Solver
+2026-05-03 06:36:48,305 [INFO] main: Best solver gene: [2, 4, 1, 1, 1, 3, 2, 2, 1, 1, 5]
+2026-05-03 06:36:48,478 [INFO] main: === Round 2 ===
+2026-05-03 06:36:48,478 [INFO] main: Currently Optimizing: Problem
+2026-05-03 06:40:46,283 [INFO] main: Best problem gene (functions): [-1, -1, -1, 1, 3]
+2026-05-03 06:40:46,283 [INFO] main: Currently Optimizing: Solver
+2026-05-03 06:44:09,239 [INFO] main: Best solver gene: [2, 4, 1, 1, 1, 3, 2, 2, 1, 1, 5]
+2026-05-03 06:44:09,405 [INFO] main: Adversarial co-evolution completed
+2026-05-03 18:51:14,246 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-03 18:51:14,248 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-05-03 18:51:14,248 [INFO] main: === Round 1 ===
+2026-05-03 18:51:14,248 [INFO] main: Currently Optimizing: Problem
+2026-05-03 18:57:08,189 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-03 18:57:08,192 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-05-03 18:57:08,192 [INFO] main: === Round 1 ===
+2026-05-03 18:57:08,192 [INFO] main: Currently Optimizing: Problem
+2026-05-03 19:16:17,710 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-03 19:16:17,712 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-05-03 19:16:17,712 [INFO] main: === Round 1 ===
+2026-05-03 19:16:17,712 [INFO] main: Currently Optimizing: Problem
+2026-05-03 19:18:08,754 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-03 19:18:08,755 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-05-03 19:18:08,756 [INFO] main: === Round 1 ===
+2026-05-03 19:18:08,756 [INFO] main: Currently Optimizing: Problem
+2026-05-03 19:25:15,941 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-03 19:25:15,942 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-05-03 19:25:15,942 [INFO] main: === Round 1 ===
+2026-05-03 19:25:15,942 [INFO] main: Currently Optimizing: Problem
+2026-05-03 19:27:58,949 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-03 19:27:58,951 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-05-03 19:27:58,951 [INFO] main: === Round 1 ===
+2026-05-03 19:27:58,951 [INFO] main: Currently Optimizing: Problem
+2026-05-03 19:33:36,736 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-03 19:33:36,739 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-05-03 19:33:36,739 [INFO] main: === Round 1 ===
+2026-05-03 19:33:36,739 [INFO] main: Currently Optimizing: Problem
+2026-05-03 19:41:46,718 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-03 19:41:46,720 [INFO] main: Initial random solver gene: [1, 1, 2, 1, 2, 3, 5, 2, 1, 3, 1]
+2026-05-03 19:41:46,720 [INFO] main: === Round 1 ===
+2026-05-03 19:41:46,720 [INFO] main: Currently Optimizing: Problem
+2026-05-03 20:06:01,323 [INFO] main: Best problem gene (functions): [-1, -1, -1, 1, 3]
+2026-05-03 20:06:01,325 [INFO] main: Currently Optimizing: Solver
+2026-05-03 20:12:53,984 [INFO] main: Best solver gene: [1, 4, 1, 1, 3, 2, 2, 1, 1, 1, 5]
+2026-05-03 20:12:54,159 [INFO] main: === Round 2 ===
+2026-05-03 20:12:54,160 [INFO] main: Currently Optimizing: Problem
+2026-05-03 20:21:44,021 [INFO] main: Best problem gene (functions): [4, -1, 2, -1, 3]
+2026-05-03 20:21:44,022 [INFO] main: Currently Optimizing: Solver
+2026-05-03 20:26:42,375 [INFO] main: Best solver gene: [0, 1, 2, 1, 6, 6, 3, 3, 2, 2, 2]
+2026-05-03 20:26:42,546 [INFO] main: === Round 3 ===
+2026-05-03 20:26:42,546 [INFO] main: Currently Optimizing: Problem
+2026-05-03 20:36:38,859 [INFO] main: Best problem gene (functions): [-1, 3, 3, 3, 4]
+2026-05-03 20:36:38,859 [INFO] main: Currently Optimizing: Solver
+2026-05-03 20:43:47,196 [INFO] main: Best solver gene: [1, 3, 2, 1, 6, 1, 2, 2, 2, 4, 4]
+2026-05-03 20:43:47,513 [INFO] main: === Round 4 ===
+2026-05-03 20:43:47,515 [INFO] main: Currently Optimizing: Problem
+2026-05-03 21:10:15,944 [INFO] main: Best problem gene (functions): [1, 0, 4, 4, 4]
+2026-05-03 21:10:15,944 [INFO] main: Currently Optimizing: Solver
+2026-05-03 21:15:36,808 [INFO] main: Best solver gene: [1, 3, 2, 1, 6, 3, 2, 3, 2, 2, 2]
+2026-05-03 21:15:36,984 [INFO] main: === Round 5 ===
+2026-05-03 21:15:36,985 [INFO] main: Currently Optimizing: Problem
+2026-05-03 21:37:37,392 [INFO] main: Best problem gene (functions): [3, 4, 4, 0, 4]
+2026-05-03 21:37:37,392 [INFO] main: Currently Optimizing: Solver
+2026-05-03 21:44:28,861 [INFO] main: Best solver gene: [1, 2, 2, 2, 5, 3, 5, 3, 3, 1, 4]
+2026-05-03 21:44:29,030 [INFO] main: Adversarial co-evolution completed
+2026-05-04 00:46:55,392 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-04 00:46:55,394 [INFO] main: Initial random solver gene: [0, 3, 1, 1, 3, 3, 5, 2, 1, 2, 4]
+2026-05-04 00:46:55,394 [INFO] main: === Round 1 ===
+2026-05-04 00:46:55,394 [INFO] main: Currently Optimizing: Problem
+2026-05-04 00:55:17,950 [INFO] main: Best problem gene (functions): [4, 6, 5, 5, 0]
+2026-05-04 00:55:17,952 [INFO] main: Currently Optimizing: Solver
+2026-05-04 01:00:41,973 [INFO] main: Best solver gene: [0, 3, 2, 1, 6, 4, 6, 2, 1, 3, 2]
+2026-05-04 01:00:42,146 [INFO] main: === Round 2 ===
+2026-05-04 01:00:42,148 [INFO] main: Currently Optimizing: Problem
+2026-05-04 01:13:36,499 [INFO] main: Best problem gene (functions): [3, 3, -1, 3, -1]
+2026-05-04 01:13:36,499 [INFO] main: Currently Optimizing: Solver
+2026-05-04 01:18:16,434 [INFO] main: Best solver gene: [0, 4, 2, 2, 6, 4, 4, 2, 2, 3, 4]
+2026-05-04 01:18:16,600 [INFO] main: === Round 3 ===
+2026-05-04 01:18:16,600 [INFO] main: Currently Optimizing: Problem
+2026-05-04 01:28:54,773 [INFO] main: Best problem gene (functions): [5, 2, 3, 3, 2]
+2026-05-04 01:28:54,773 [INFO] main: Currently Optimizing: Solver
+2026-05-04 01:34:09,933 [INFO] main: Best solver gene: [1, 4, 1, 1, 1, 5, 2, 2, 2, 1, 2]
+2026-05-04 01:34:10,103 [INFO] main: === Round 4 ===
+2026-05-04 01:34:10,104 [INFO] main: Currently Optimizing: Problem
+2026-05-04 01:42:13,415 [INFO] main: Best problem gene (functions): [3, 0, 4, -1, 3]
+2026-05-04 01:42:13,415 [INFO] main: Currently Optimizing: Solver
+2026-05-04 01:47:37,676 [INFO] main: Best solver gene: [1, 4, 1, 1, 4, 3, 2, 2, 2, 1, 2]
+2026-05-04 01:47:37,852 [INFO] main: === Round 5 ===
+2026-05-04 01:47:37,853 [INFO] main: Currently Optimizing: Problem
+2026-05-04 01:58:43,571 [INFO] main: Best problem gene (functions): [3, 2, 1, 4, 3]
+2026-05-04 01:58:43,571 [INFO] main: Currently Optimizing: Solver
+2026-05-04 02:03:48,216 [INFO] main: Best solver gene: [1, 4, 2, 2, 2, 4, 3, 2, 2, 2, 2]
+2026-05-04 02:03:48,383 [INFO] main: Adversarial co-evolution completed
+2026-05-04 12:21:21,449 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-04 12:21:21,451 [INFO] main: Initial random solver gene: [0, 2, 1, 0, 3, 1, 4, 2, 3, 3, 3]
+2026-05-04 12:21:21,451 [INFO] main: === Round 1 ===
+2026-05-04 12:21:21,451 [INFO] main: Currently Optimizing: Problem
+2026-05-04 12:40:42,748 [INFO] main: Best problem gene (functions): [3, 4, 4, 4, -1]
+2026-05-04 12:40:42,749 [INFO] main: Currently Optimizing: Solver
+2026-05-04 12:52:32,315 [INFO] main: Best solver gene: [0, 1, 2, 1, 5, 6, 6, 2, 2, 2, 1]
+2026-05-04 12:52:32,650 [INFO] main: === Round 2 ===
+2026-05-04 12:52:32,652 [INFO] main: Currently Optimizing: Problem
+2026-05-04 13:19:58,223 [INFO] main: Best problem gene (functions): [1, 3, 4, 0, 2]
+2026-05-04 13:19:58,223 [INFO] main: Currently Optimizing: Solver
+2026-05-04 13:28:00,405 [INFO] main: Best solver gene: [1, 1, 2, 1, 3, 6, 2, 1, 1, 1, 5]
+2026-05-04 13:28:00,575 [INFO] main: === Round 3 ===
+2026-05-04 13:28:00,576 [INFO] main: Currently Optimizing: Problem
+2026-05-04 13:39:02,074 [INFO] main: Best problem gene (functions): [4, 0, 4, 4, 0]
+2026-05-04 13:39:02,074 [INFO] main: Currently Optimizing: Solver
+2026-05-04 13:47:58,197 [INFO] main: Best solver gene: [1, 3, 2, 1, 6, 5, 4, 2, 3, 4, 2]
+2026-05-04 13:47:58,544 [INFO] main: === Round 4 ===
+2026-05-04 13:47:58,546 [INFO] main: Currently Optimizing: Problem
+2026-05-04 14:25:36,294 [INFO] main: Best problem gene (functions): [0, 0, 0, 0, 0]
+2026-05-04 14:25:36,294 [INFO] main: Currently Optimizing: Solver
+2026-05-04 14:36:55,610 [INFO] main: Best solver gene: [1, 2, 2, 2, 2, 2, 4, 1, 3, 1, 5]
+2026-05-04 14:36:55,965 [INFO] main: === Round 5 ===
+2026-05-04 14:36:55,967 [INFO] main: Currently Optimizing: Problem
+2026-05-04 15:01:46,598 [INFO] main: Best problem gene (functions): [3, 4, -1, 2, 0]
+2026-05-04 15:01:46,598 [INFO] main: Currently Optimizing: Solver
+2026-05-04 15:15:20,225 [INFO] main: Best solver gene: [1, 2, 2, 1, 6, 6, 2, 1, 1, 5, 2]
+2026-05-04 15:15:20,399 [INFO] main: Adversarial co-evolution completed
+2026-05-04 16:50:09,107 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-04 16:50:09,109 [INFO] main: Initial random solver gene: [2, 4, 2, 0, 3, 6, 4, 3, 2, 5, 2]
+2026-05-04 16:50:09,109 [INFO] main: === Round 1 ===
+2026-05-04 16:50:09,109 [INFO] main: Currently Optimizing: Problem
+2026-05-04 16:54:29,561 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-04 16:54:29,563 [INFO] main: Initial random solver gene: [0, 1, 2, 0, 1, 6, 6, 2, 1, 3, 1]
+2026-05-04 16:54:29,563 [INFO] main: === Round 1 ===
+2026-05-04 16:54:29,564 [INFO] main: Currently Optimizing: Problem
+2026-05-04 17:07:56,160 [INFO] main: Best problem gene (functions): [3, 4, 6, 4, 4]
+2026-05-04 17:07:56,160 [INFO] main: Currently Optimizing: Solver
+2026-05-04 17:13:07,812 [INFO] main: Best solver gene: [1, 2, 2, 2, 2, 1, 4, 3, 3, 2, 5]
+2026-05-04 17:13:07,983 [INFO] main: === Round 2 ===
+2026-05-04 17:13:07,983 [INFO] main: Currently Optimizing: Problem
+2026-05-04 17:25:06,803 [INFO] main: Best problem gene (functions): [4, 6, 3, 6, 6]
+2026-05-04 17:25:06,803 [INFO] main: Currently Optimizing: Solver
+2026-05-04 17:29:10,515 [INFO] main: Best solver gene: [1, 2, 1, 1, 2, 2, 2, 1, 2, 4, 2]
+2026-05-04 17:29:10,687 [INFO] main: === Round 3 ===
+2026-05-04 17:29:10,687 [INFO] main: Currently Optimizing: Problem
+2026-05-04 17:38:18,553 [INFO] main: Best problem gene (functions): [3, 6, 2, 4, 2]
+2026-05-04 17:38:18,554 [INFO] main: Currently Optimizing: Solver
+2026-05-04 17:43:46,567 [INFO] main: Best solver gene: [1, 1, 2, 1, 6, 5, 3, 3, 3, 1, 3]
+2026-05-04 17:43:46,740 [INFO] main: === Round 4 ===
+2026-05-04 17:43:46,740 [INFO] main: Currently Optimizing: Problem
+2026-05-04 17:58:54,333 [INFO] main: Best problem gene (functions): [3, 6, 1, 0, 1]
+2026-05-04 17:58:54,333 [INFO] main: Currently Optimizing: Solver
+2026-05-04 18:02:32,314 [INFO] main: Best solver gene: [0, 1, 1, 1, 2, 4, 2, 1, 3, 4, 3]
+2026-05-04 18:02:32,485 [INFO] main: === Round 5 ===
+2026-05-04 18:02:32,486 [INFO] main: Currently Optimizing: Problem
+2026-05-04 18:10:51,903 [INFO] main: Best problem gene (functions): [6, 4, 4, 6, 3]
+2026-05-04 18:10:51,903 [INFO] main: Currently Optimizing: Solver
+2026-05-04 18:15:30,079 [INFO] main: Best solver gene: [0, 4, 2, 2, 3, 6, 5, 3, 1, 1, 3]
+2026-05-04 18:15:30,249 [INFO] main: Adversarial co-evolution completed
+2026-05-04 20:48:05,677 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-04 20:48:05,679 [INFO] main: Initial random solver gene: [1, 4, 2, 2, 2, 2, 6, 1, 1, 3, 2]
+2026-05-04 20:48:05,679 [INFO] main: === Round 1 ===
+2026-05-04 20:48:05,679 [INFO] main: Currently Optimizing: Problem
+2026-05-04 20:48:42,255 [INFO] main: Start adversarial co-evolution for 5 rounds
+2026-05-04 20:48:42,257 [INFO] main: Initial random solver gene: [1, 4, 2, 2, 4, 4, 3, 1, 1, 2, 4]
+2026-05-04 20:48:42,257 [INFO] main: === Round 1 ===
+2026-05-04 20:48:42,257 [INFO] main: Currently Optimizing: Problem
+2026-05-04 20:55:04,869 [INFO] main: Start adversarial co-evolution for 7 rounds
+2026-05-04 20:55:04,872 [INFO] main: Initial random solver gene: [1, 1, 1, 0, 5, 4, 3, 1, 2, 2, 3]
+2026-05-04 20:55:04,872 [INFO] main: === Round 1 ===
+2026-05-04 20:55:04,872 [INFO] main: Currently Optimizing: Problem
+2026-05-04 21:07:06,629 [INFO] main: Best problem gene (functions): [-1, 4, -1, -1, -1]
+2026-05-04 21:07:06,629 [INFO] main: Currently Optimizing: Solver
+2026-05-04 21:11:18,519 [INFO] main: Best solver gene: [1, 4, 2, 1, 2, 6, 2, 1, 3, 4, 2]
+2026-05-04 21:11:18,691 [INFO] main: === Round 2 ===
+2026-05-04 21:11:18,692 [INFO] main: Currently Optimizing: Problem
+2026-05-04 21:21:06,726 [INFO] main: Best problem gene (functions): [4, 1, 4, 1, 2]
+2026-05-04 21:21:06,726 [INFO] main: Currently Optimizing: Solver
+2026-05-04 21:24:59,547 [INFO] main: Best solver gene: [0, 1, 2, 1, 2, 4, 2, 1, 1, 3, 5]
+2026-05-04 21:24:59,717 [INFO] main: === Round 3 ===
+2026-05-04 21:24:59,718 [INFO] main: Currently Optimizing: Problem
+2026-05-04 21:34:08,551 [INFO] main: Best problem gene (functions): [3, 4, 0, 1, 3]
+2026-05-04 21:34:08,551 [INFO] main: Currently Optimizing: Solver
+2026-05-04 21:39:30,172 [INFO] main: Best solver gene: [1, 1, 1, 2, 5, 2, 2, 3, 1, 2, 2]
+2026-05-04 21:39:30,348 [INFO] main: === Round 4 ===
+2026-05-04 21:39:30,348 [INFO] main: Currently Optimizing: Problem
+2026-05-04 21:51:31,411 [INFO] main: Best problem gene (functions): [4, 5, 1, 2, 3]
+2026-05-04 21:51:31,411 [INFO] main: Currently Optimizing: Solver
+2026-05-04 21:55:16,169 [INFO] main: Best solver gene: [2, 1, 1, 0, 3, 5, 3, 3, 3, 3, 1]
+2026-05-04 21:55:16,346 [INFO] main: === Round 5 ===
+2026-05-04 21:55:16,347 [INFO] main: Currently Optimizing: Problem
+2026-05-04 22:05:39,237 [INFO] main: Best problem gene (functions): [-1, 3, 3, 0, 4]
+2026-05-04 22:05:39,237 [INFO] main: Currently Optimizing: Solver
+2026-05-04 22:09:44,966 [INFO] main: Best solver gene: [2, 4, 2, 2, 3, 6, 3, 3, 1, 3, 4]
+2026-05-04 22:09:45,137 [INFO] main: === Round 6 ===
+2026-05-04 22:09:45,137 [INFO] main: Currently Optimizing: Problem
+2026-05-04 22:21:25,071 [INFO] main: Best problem gene (functions): [1, 6, 4, 0, 6]
+2026-05-04 22:21:25,071 [INFO] main: Currently Optimizing: Solver
+2026-05-04 22:25:06,577 [INFO] main: Best solver gene: [0, 4, 1, 1, 4, 2, 2, 2, 1, 3, 4]
+2026-05-04 22:25:06,749 [INFO] main: === Round 7 ===
+2026-05-04 22:25:06,749 [INFO] main: Currently Optimizing: Problem
+2026-05-04 22:32:45,204 [INFO] main: Best problem gene (functions): [0, 4, 1, 4, 0]
+2026-05-04 22:32:45,205 [INFO] main: Currently Optimizing: Solver
+2026-05-04 22:37:49,091 [INFO] main: Best solver gene: [1, 3, 2, 2, 5, 3, 2, 1, 3, 1, 5]
+2026-05-04 22:37:49,266 [INFO] main: Adversarial co-evolution completed
+2026-05-07 17:55:17,609 [INFO] main: Start adversarial co-evolution for 2 rounds
+2026-05-07 17:55:17,611 [INFO] main: Initial random solver gene: [2, 3, 1, 2, 3, 5, 1, 3, 3, 5, 5]
+2026-05-07 17:55:17,611 [INFO] main: === Round 1 ===
+2026-05-07 17:55:17,612 [INFO] main: Currently Optimizing: Problem
+2026-05-07 18:00:01,394 [INFO] main: Best problem gene (functions): [4, 3, -1, 4, 4]
+2026-05-07 18:00:01,395 [INFO] main: Currently Optimizing: Solver
+2026-05-07 18:01:55,522 [INFO] main: Best solver gene: [0, 4, 2, 2, 3, 5, 6, 2, 2, 1, 3]
+2026-05-07 18:01:55,565 [INFO] main: === Round 2 ===
+2026-05-07 18:01:55,565 [INFO] main: Currently Optimizing: Problem
+2026-05-07 18:04:45,230 [INFO] main: Best problem gene (functions): [4, 4, 6, 3, 4]
+2026-05-07 18:04:45,230 [INFO] main: Currently Optimizing: Solver
+2026-05-07 18:06:24,941 [INFO] main: Best solver gene: [0, 3, 2, 2, 2, 3, 4, 2, 1, 2, 5]
+2026-05-07 18:06:24,983 [INFO] main: Adversarial co-evolution completed

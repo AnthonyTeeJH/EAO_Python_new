@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "suite": "SAMPLED",
+  "objective_scale": "raw_composite_objective",
+  "bounds": [
+    -5.0,
+    5.0
+  ],
+  "component_slots": 5,
+  "datasets": {
+    "10": {
+      "path": "random_problems_continuous_10D.pickle",
+      "source": "EAO/Results/gen_prob_set/random_problems_continuous_10D.pickle",
+      "size_bytes": 15361,
+      "sha256": "71b80adb8fc39bd1a2c86cf1379f6cba1815c3f0de55315c95f6a1219c9183ed",
+      "problem_count": 30,
+      "gene_length": 60
+    },
+    "30": {
+      "path": "random_problems_continuous_30D.pickle",
+      "source": "EAO/Results/gen_prob_set/random_problems_continuous_30D.pickle",
+      "size_bytes": 42349,
+      "sha256": "bab70cf43c4210bd15dec264842aff2248d7079ee72f9bd61150e1c20db7bfda",
+      "problem_count": 30,
+      "gene_length": 160
+    }
+  },
+  "native_evaluator": {
+    "path": "comp_problem.dll",
+    "source": "EAO/validation/comp_problem.dll",
+    "size_bytes": 691236,
+    "sha256": "6c5c943d0e557ff264080ad3d50e5d08d4d4407faa6d65ce56a62a76ffd8df50"
+  },
+  "legacy_python_wrapper": {
+    "path": "comp_problem_new_legacy.py",
+    "source": "EAO/validation/comp_problem_new.py",
+    "size_bytes": 995,
+    "sha256": "7e91d4973aefc0048631de21db7fe7e7280226c46b8d3ada25357a018c54b5e9"
+  },
+  "native_platform": "Windows x64",
+  "formula_provenance": "Use the exact legacy validation DLL. Corresponding composite C/C++ source was not found in the old EAO project."
+}

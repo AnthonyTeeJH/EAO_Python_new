@@ -1,0 +1,54 @@
+2026-04-10 15:35:57,254 [INFO] cli: Start adversarial co-evolution for 3 rounds
+2026-04-10 15:35:57,254 [INFO] cli: === Round 1 ===
+2026-04-10 15:35:57,254 [INFO] cli: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-10 15:36:38,055 [INFO] cli: Best solver gene: [0, 3, 2, 2, 6, 6, 2, 3, 2, 1, 4]
+2026-04-10 15:36:38,055 [INFO] cli: === Round 2 ===
+2026-04-10 15:37:06,009 [INFO] cli: Best problem gene (functions): [-1, -1, 2, -1, 3]
+2026-04-10 15:37:29,557 [INFO] cli: Best solver gene: [0, 3, 2, 2, 6, 6, 3, 3, 2, 1, 4]
+2026-04-10 15:37:29,557 [INFO] cli: === Round 3 ===
+2026-04-10 15:38:09,733 [INFO] cli: Best problem gene (functions): [4, 4, 1, 2, 1]
+2026-04-10 15:39:00,486 [INFO] cli: Best solver gene: [0, 3, 2, 2, 6, 6, 3, 3, 2, 1, 4]
+2026-04-10 15:39:00,487 [INFO] cli: Adversarial co-evolution completed
+2026-04-10 15:49:13,260 [INFO] cli: Start adversarial co-evolution for 3 rounds
+2026-04-10 15:49:13,260 [INFO] cli: === Round 1 ===
+2026-04-10 15:49:13,260 [INFO] cli: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-10 15:49:13,260 [INFO] cli: Currently Optimizing: Solver
+2026-04-10 15:50:59,403 [INFO] cli: Start adversarial co-evolution for 3 rounds
+2026-04-10 15:50:59,405 [INFO] cli: === Round 1 ===
+2026-04-10 15:50:59,405 [INFO] cli: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-10 15:50:59,405 [INFO] cli: Currently Optimizing: Solver
+2026-04-10 15:51:40,219 [INFO] cli: Best solver gene: [0, 3, 2, 2, 6, 6, 2, 3, 2, 1, 4]
+2026-04-10 15:51:40,220 [INFO] cli: === Round 2 ===
+2026-04-10 15:51:40,220 [INFO] cli: Currently Optimizing: Problem
+2026-04-10 15:52:08,102 [INFO] cli: Best problem gene (functions): [-1, -1, 2, -1, 3]
+2026-04-10 15:52:08,102 [INFO] cli: Currently Optimizing: Solver
+2026-04-10 15:52:31,661 [INFO] cli: Best solver gene: [0, 3, 2, 2, 6, 6, 3, 3, 2, 1, 4]
+2026-04-10 15:52:31,661 [INFO] cli: === Round 3 ===
+2026-04-10 15:52:31,661 [INFO] cli: Currently Optimizing: Problem
+2026-04-10 15:53:11,908 [INFO] cli: Best problem gene (functions): [4, 4, 1, 2, 1]
+2026-04-10 15:53:11,908 [INFO] cli: Currently Optimizing: Solver
+2026-04-10 15:54:02,437 [INFO] cli: Best solver gene: [0, 3, 2, 2, 6, 6, 3, 3, 2, 1, 4]
+2026-04-10 15:54:02,438 [INFO] cli: Adversarial co-evolution completed
+2026-04-14 13:33:56,342 [INFO] cli: Start adversarial co-evolution for 3 rounds
+2026-04-14 13:33:56,342 [INFO] cli: === Round 1 ===
+2026-04-14 13:33:56,342 [INFO] cli: Initial random problem gene (functions): [1, -1, 0, -1, 4]
+2026-04-14 13:33:56,344 [INFO] cli: Currently Optimizing: Solver
+2026-04-14 13:34:37,790 [INFO] cli: Best solver gene: [0, 3, 2, 2, 6, 6, 2, 3, 2, 1, 4]
+2026-04-14 13:34:37,791 [INFO] cli: === Round 2 ===
+2026-04-14 13:34:37,791 [INFO] cli: Currently Optimizing: Problem
+2026-04-14 13:35:06,359 [INFO] cli: Best problem gene (functions): [-1, -1, 2, -1, 3]
+2026-04-14 13:35:06,359 [INFO] cli: Currently Optimizing: Solver
+2026-04-14 13:35:30,335 [INFO] cli: Best solver gene: [0, 3, 2, 2, 6, 6, 3, 3, 2, 1, 4]
+2026-04-14 13:35:30,336 [INFO] cli: === Round 3 ===
+2026-04-14 13:35:30,336 [INFO] cli: Currently Optimizing: Problem
+2026-04-14 13:43:23,183 [INFO] cli: Start adversarial co-evolution for 3 rounds
+2026-04-14 13:43:23,183 [INFO] cli: Initial random solver gene: [1, 1, 1, 0, 6, 1, 1, 2, 1, 1, 2]
+2026-04-14 13:43:23,183 [INFO] cli: === Round 1 ===
+2026-04-14 13:43:23,183 [INFO] cli: Currently Optimizing: Problem
+2026-04-14 13:44:24,901 [INFO] cli: Best problem gene (functions): [1, 1, 2, 2, 2]
+2026-04-14 13:44:24,901 [INFO] cli: Currently Optimizing: Solver
+2026-04-14 13:45:28,134 [INFO] cli: Best solver gene: [0, 2, 2, 1, 4, 3, 4, 3, 3, 2, 1]
+2026-04-14 13:45:28,134 [INFO] cli: === Round 2 ===
+2026-04-14 13:45:28,134 [INFO] cli: Currently Optimizing: Problem
+2026-04-14 13:46:14,089 [INFO] cli: Best problem gene (functions): [1, 1, 2, 2, 2]
+2026-04-14 13:46:14,089 [INFO] cli: Currently Optimizing: Solver

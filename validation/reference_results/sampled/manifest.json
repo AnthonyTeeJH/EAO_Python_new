@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "suite": "SAMPLED",
+  "objective_scale": "raw_composite_objective",
+  "objective": "raw objective returned by legacy comp_problem.dll; lower is better; no CEC function bias is subtracted",
+  "function_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "runs": 30,
+  "dataset_and_evaluator_provenance": [
+    {
+      "source": "EAO/Results/gen_prob_set/random_problems_continuous_10D.pickle",
+      "bytes": 15361,
+      "sha256": "71b80adb8fc39bd1a2c86cf1379f6cba1815c3f0de55315c95f6a1219c9183ed"
+    },
+    {
+      "source": "EAO/Results/gen_prob_set/random_problems_continuous_30D.pickle",
+      "bytes": 42349,
+      "sha256": "bab70cf43c4210bd15dec264842aff2248d7079ee72f9bd61150e1c20db7bfda"
+    },
+    {
+      "source": "EAO/validation/comp_problem.dll",
+      "bytes": 691236,
+      "sha256": "6c5c943d0e557ff264080ad3d50e5d08d4d4407faa6d65ce56a62a76ffd8df50"
+    },
+    {
+      "source": "EAO/validation/comp_problem_new.py",
+      "bytes": 995,
+      "sha256": "7e91d4973aefc0048631de21db7fe7e7280226c46b8d3ada25357a018c54b5e9"
+    }
+  ],
+  "historical_metadata": {
+    "status": "unknown",
+    "description": "Original result pickles contain only the 30-by-30 objective arrays. Exact generating evaluation budgets, seeds and evaluator/dataset hashes were not stored, so compatibility with the currently archived dataset and DLL cannot be historically certified. The dataset and evaluator hashes above identify the currently available legacy artifacts, not recorded provenance of the historical runs.",
+    "script_evidence": "EAO/validation/result_validation_adv_sota.py uses Com_Problem from validation/comp_problem_new.py and consumes raw test() values without CEC bias subtraction. Its current configuration specifies 30D, RUNS=30 and EVALUATION_BUDGET=100000, but currently targets agst_lshade; this does not certify the generating settings of rand_gen_prob result files.",
+    "algorithm_note": "The legacy filename lshade is retained. The current generation script references pyade.ilshade; the stored file itself does not identify the generating implementation."
+  },
+  "files": [
+    {
+      "algorithm": "cmaes",
+      "dimension": 10,
+      "file": "rand_gen_prob_cmaes_result_10D.pickle",
+      "source": "EAO/Results/gen_prob_result/rand_gen_prob_cmaes_result_10D.pickle",
+      "sha256": "b1599d4280e7027dd07f7b8008026a6c44b0906c876d6fb6b6296eda34f53989",
+      "bytes": 17321,
+      "shape": [
+        30,
+        30
+      ],
+      "all_finite": true,
+      "max_evaluations": null,
+      "seed": null
+    },
+    {
+      "algorithm": "cmaes",
+      "dimension": 30,
+      "file": "rand_gen_prob_cmaes_result_30D.pickle",
+      "source": "EAO/Results/gen_prob_result/rand_gen_prob_cmaes_result_30D.pickle",
+      "sha256": "265b9a5e51fa9b90030ce37efed2a27fbc0671b065e325dcdf7c2ba81b522608",
+      "bytes": 8236,
+      "shape": [
+        30,
+        30
+      ],
+      "all_finite": true,
+      "max_evaluations": null,
+      "seed": null
+    },
+    {
+      "algorithm": "es",
+      "dimension": 10,
+      "file": "rand_gen_prob_es_result_10D.pickle",
+      "source": "EAO/Results/gen_prob_result/rand_gen_prob_es_result_10D.pickle",
+      "sha256": "d319b2db612f9527a058b77fbaf084a23294489ddeefbce6a953cd30a46f751b",
+      "bytes": 8236,
+      "shape": [
+        30,
+        30
+      ],
+      "all_finite": true,
+      "max_evaluations": null,
+      "seed": null
+    },
+    {
+      "algorithm": "es",
+      "dimension": 30,
+      "file": "rand_gen_prob_es_result_30D.pickle",
+      "source": "EAO/Results/gen_prob_result/rand_gen_prob_es_result_30D.pickle",
+      "sha256": "1e68beb801271715db4ee88d8a0eab22c82a9298461d32ecc369e35bdf546b6d",
+      "bytes": 8236,
+      "shape": [
+        30,
+        30
+      ],
+      "all_finite": true,
+      "max_evaluations": null,
+      "seed": null
+    },
+    {
+      "algorithm": "JHSolver",
+      "dimension": 10,
+      "file": "rand_gen_prob_JHSolver_result_10D.pickle",
+      "source": "EAO/Results/gen_prob_result/rand_gen_prob_JHSolver_result_10D.pickle",
+      "sha256": "743f4559a81a3f0264591d821550cd8bb111149483ccb5a3f7def02e6d367077",
+      "bytes": 17321,
+      "shape": [
+        30,
+        30
+      ],
+      "all_finite": true,
+      "max_evaluations": null,
+      "seed": null
+    },
+    {
+      "algorithm": "JHSolver",
+      "dimension": 30,
+      "file": "rand_gen_prob_JHSolver_result_30D.pickle",
+      "source": "EAO/Results/gen_prob_result/rand_gen_prob_JHSolver_result_30D.pickle",
+      "sha256": "62098af2f78ec9da25c3668893fdec9145830abdd2ae92329b2f5fb7c8434826",
+      "bytes": 8236,
+      "shape": [
+        30,
+        30
+      ],
+      "all_finite": true,
+      "max_evaluations": null,
+      "seed": null
+    },
+    {
+      "algorithm": "lshade",
+      "dimension": 10,
+      "file": "rand_gen_prob_lshade_result_10D.pickle",
+      "source": "EAO/Results/gen_prob_result/rand_gen_prob_lshade_result_10D.pickle",
+      "sha256": "33deffb492de809f40067600c3a209d763d3da6b6f98a3b29cb47c178e01840a",
+      "bytes": 17321,
+      "shape": [
+        30,
+        30
+      ],
+      "all_finite": true,
+      "max_evaluations": null,
+      "seed": null
+    },
+    {
+      "algorithm": "lshade",
+      "dimension": 30,
+      "file": "rand_gen_prob_lshade_result_30D.pickle",
+      "source": "EAO/Results/gen_prob_result/rand_gen_prob_lshade_result_30D.pickle",
+      "sha256": "77ffc85786f71b7ae61f6b162cc883814c9de10d729b82ec2dd19f43b2e048ac",
+      "bytes": 17321,
+      "shape": [
+        30,
+        30
+      ],
+      "all_finite": true,
+      "max_evaluations": null,
+      "seed": null
+    },
+    {
+      "algorithm": "sga",
+      "dimension": 10,
+      "file": "rand_gen_prob_sga_result_10D.pickle",
+      "source": "EAO/Results/gen_prob_result/rand_gen_prob_sga_result_10D.pickle",
+      "sha256": "89611df2cdf4fbc39c7e3aeeca7ecd91fd88611ca2ae5c84c85136d9ffb0dcb6",
+      "bytes": 8236,
+      "shape": [
+        30,
+        30
+      ],
+      "all_finite": true,
+      "max_evaluations": null,
+      "seed": null
+    },
+    {
+      "algorithm": "sga",
+      "dimension": 30,
+      "file": "rand_gen_prob_sga_result_30D.pickle",
+      "source": "EAO/Results/gen_prob_result/rand_gen_prob_sga_result_30D.pickle",
+      "sha256": "8a2ad841c3c570822461c411739ca6970114e74233a53fe75629c2779b18d08f",
+      "bytes": 8236,
+      "shape": [
+        30,
+        30
+      ],
+      "all_finite": true,
+      "max_evaluations": null,
+      "seed": null
+    }
+  ]
+}

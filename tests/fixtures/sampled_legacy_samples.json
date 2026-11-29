@@ -1,0 +1,671 @@
+{
+  "source": "EAO/validation/comp_problem_new.py + comp_problem.dll",
+  "source_dll_sha256": "6c5c943d0e557ff264080ad3d50e5d08d4d4407faa6d65ce56a62a76ffd8df50",
+  "objective_scale": "raw_composite_objective",
+  "dataset_sha256": {
+    "10": "71b80adb8fc39bd1a2c86cf1379f6cba1815c3f0de55315c95f6a1219c9183ed",
+    "30": "bab70cf43c4210bd15dec264842aff2248d7079ee72f9bd61150e1c20db7bfda"
+  },
+  "cases": [
+    {
+      "dimension": 10,
+      "problem_id": 1,
+      "objectives": {
+        "zero": 1620.9829145355516,
+        "lower": 1996.6291196293687,
+        "upper": 2183.339271641932,
+        "spread": 1504.3782936093562,
+        "first_active_shift": 5143.794091991021
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 2,
+      "objectives": {
+        "zero": 1535.2359282936593,
+        "lower": 2509.517111640746,
+        "upper": 2129.926456496674,
+        "spread": 1636.6705318359664,
+        "first_active_shift": 4756.680987638687
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 3,
+      "objectives": {
+        "zero": 1063.9151399632003,
+        "lower": 3271.4922387119796,
+        "upper": 2828.8648434616507,
+        "spread": 1751.4905905978917,
+        "first_active_shift": 2210.524575602877
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 4,
+      "objectives": {
+        "zero": 389.39142527407193,
+        "lower": 3115.573685853002,
+        "upper": 2300.2779059217874,
+        "spread": 830.2852550634616,
+        "first_active_shift": 8021.25925040167
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 5,
+      "objectives": {
+        "zero": 1223.7330011837048,
+        "lower": 1864.1178696519814,
+        "upper": 4973.516308434964,
+        "spread": 1215.6519928872901,
+        "first_active_shift": 5185.654056275535
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 6,
+      "objectives": {
+        "zero": 1337.511259465967,
+        "lower": 6313.007815240195,
+        "upper": 384.49652172248904,
+        "spread": 298.2785815596034,
+        "first_active_shift": 6423.419941329534
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 7,
+      "objectives": {
+        "zero": 305.6468755219172,
+        "lower": 3120.482201698446,
+        "upper": 1379.3403606380534,
+        "spread": 495.44214121197746,
+        "first_active_shift": 6816.90727762348
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 8,
+      "objectives": {
+        "zero": 2259.1536894171013,
+        "lower": 2169.0798249212958,
+        "upper": 2362.8475738419424,
+        "spread": 1421.224995772855,
+        "first_active_shift": 15218.023134458228
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 9,
+      "objectives": {
+        "zero": 2323.0140926046356,
+        "lower": 1611.729246782742,
+        "upper": 2951.809925033127,
+        "spread": 3101.445896539657,
+        "first_active_shift": 9852.507075637328
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 10,
+      "objectives": {
+        "zero": 1768.4223719247434,
+        "lower": 1823.1060331236615,
+        "upper": 1493.059155600858,
+        "spread": 1296.2801252764064,
+        "first_active_shift": 7034.182129913254
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 11,
+      "objectives": {
+        "zero": 1739.3110740652714,
+        "lower": 2824.558767987147,
+        "upper": 2681.3210196418195,
+        "spread": 2385.0945555970948,
+        "first_active_shift": 4357.172549966588
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 12,
+      "objectives": {
+        "zero": 1656.0639807302214,
+        "lower": 2727.6559475530335,
+        "upper": 2375.0849192892447,
+        "spread": 1832.4121271487616,
+        "first_active_shift": 6836.189331922424
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 13,
+      "objectives": {
+        "zero": 1620.3091195064162,
+        "lower": 2143.801400790698,
+        "upper": 1003.2803141057587,
+        "spread": 1401.913560580094,
+        "first_active_shift": 8100.868666538248
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 14,
+      "objectives": {
+        "zero": 312.2984533021642,
+        "lower": 2788.7372721970837,
+        "upper": 1845.1223370621092,
+        "spread": 700.4938066010453,
+        "first_active_shift": 2113.350720391485
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 15,
+      "objectives": {
+        "zero": 694.3282306808896,
+        "lower": 1945.7869689290953,
+        "upper": 4221.610907616287,
+        "spread": 1145.9755880195346,
+        "first_active_shift": 2780.316289910399
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 16,
+      "objectives": {
+        "zero": 877.9126786827555,
+        "lower": 1891.860439842033,
+        "upper": 2943.7556190630175,
+        "spread": 1072.7970022289967,
+        "first_active_shift": 5246.577147291806
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 17,
+      "objectives": {
+        "zero": 1064.8479085568324,
+        "lower": 2454.3572484693473,
+        "upper": 2424.8743521981487,
+        "spread": 1882.9686659885967,
+        "first_active_shift": 8019.522630865169
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 18,
+      "objectives": {
+        "zero": 1573.4493734418768,
+        "lower": 4861.922934941258,
+        "upper": 1412.5726563110804,
+        "spread": 1110.2610091892261,
+        "first_active_shift": 8190.950986620484
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 19,
+      "objectives": {
+        "zero": 1610.9689382650288,
+        "lower": 2435.7071822160756,
+        "upper": 2533.219572519529,
+        "spread": 1933.491436235184,
+        "first_active_shift": 6639.651337231
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 20,
+      "objectives": {
+        "zero": 765.5382407398293,
+        "lower": 2965.4894672353184,
+        "upper": 1586.1005904613135,
+        "spread": 584.7154932053145,
+        "first_active_shift": 4256.083484203613
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 21,
+      "objectives": {
+        "zero": 958.5496569795062,
+        "lower": 3155.876563346931,
+        "upper": 1903.3952400155604,
+        "spread": 1221.9850831694453,
+        "first_active_shift": 7326.94546770431
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 22,
+      "objectives": {
+        "zero": 735.5378775339813,
+        "lower": 4068.2212163834056,
+        "upper": 1402.8545386845576,
+        "spread": 925.2757301368987,
+        "first_active_shift": 2649.5488403062936
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 23,
+      "objectives": {
+        "zero": 1052.099478587351,
+        "lower": 2025.4666835835867,
+        "upper": 6068.87243674527,
+        "spread": 1763.6934373731556,
+        "first_active_shift": 5073.203720128906
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 24,
+      "objectives": {
+        "zero": 983.0456378490886,
+        "lower": 1773.0305905097957,
+        "upper": 2115.069583126822,
+        "spread": 1393.1439767368793,
+        "first_active_shift": 4842.980254232628
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 25,
+      "objectives": {
+        "zero": 2648.972894320159,
+        "lower": 3527.9665563069457,
+        "upper": 2765.490260987799,
+        "spread": 1873.2022085621222,
+        "first_active_shift": 7081.255219519997
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 26,
+      "objectives": {
+        "zero": 1368.4124897431286,
+        "lower": 1719.4729917502543,
+        "upper": 1427.3164112917298,
+        "spread": 1509.7117133381023,
+        "first_active_shift": 5372.308876522821
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 27,
+      "objectives": {
+        "zero": 1551.261256601676,
+        "lower": 6336.911192473707,
+        "upper": 765.6113207296437,
+        "spread": 474.88784737988686,
+        "first_active_shift": 2847.680096756764
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 28,
+      "objectives": {
+        "zero": 1094.6889907822163,
+        "lower": 2741.4668178400802,
+        "upper": 1820.4093620967044,
+        "spread": 1384.5354434501103,
+        "first_active_shift": 8108.709938692036
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 29,
+      "objectives": {
+        "zero": 593.036563423531,
+        "lower": 2484.193671241463,
+        "upper": 2556.665935020685,
+        "spread": 1239.9022349933687,
+        "first_active_shift": 5130.078581212972
+      }
+    },
+    {
+      "dimension": 10,
+      "problem_id": 30,
+      "objectives": {
+        "zero": 1481.3771096654636,
+        "lower": 2374.5436265649937,
+        "upper": 1564.9428232698897,
+        "spread": 1209.9269404107552,
+        "first_active_shift": 7214.184487988411
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 1,
+      "objectives": {
+        "zero": 1031.3414074263255,
+        "lower": 674.8868957154626,
+        "upper": 6325.148610218346,
+        "spread": 1321.7828104413643,
+        "first_active_shift": 6887.979346723008
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 2,
+      "objectives": {
+        "zero": 1158.291011794761,
+        "lower": 2191.910928132667,
+        "upper": 2142.772223234846,
+        "spread": 1501.5712829095055,
+        "first_active_shift": 5136.399011668862
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 3,
+      "objectives": {
+        "zero": 1135.6722128104066,
+        "lower": 2574.3349444037613,
+        "upper": 2910.1678706787598,
+        "spread": 1958.31127185734,
+        "first_active_shift": 6167.915425229449
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 4,
+      "objectives": {
+        "zero": 2179.785222520013,
+        "lower": 3858.91494546625,
+        "upper": 2476.1825106906053,
+        "spread": 2002.2326644579007,
+        "first_active_shift": 12125.402987128564
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 5,
+      "objectives": {
+        "zero": 890.3122432187357,
+        "lower": 2774.2978143843598,
+        "upper": 2468.132055743736,
+        "spread": 1235.041946682572,
+        "first_active_shift": 7892.823064588317
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 6,
+      "objectives": {
+        "zero": 707.2282117268312,
+        "lower": 2637.835074127771,
+        "upper": 4868.834196096838,
+        "spread": 1175.9049398497918,
+        "first_active_shift": 5097.607929229651
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 7,
+      "objectives": {
+        "zero": 12739.246685781616,
+        "lower": 12841.346050819438,
+        "upper": 12793.377120941825,
+        "spread": 11464.347148627681,
+        "first_active_shift": 19709.363813534106
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 8,
+      "objectives": {
+        "zero": 873.3570447414261,
+        "lower": 3002.2804583628563,
+        "upper": 2218.5905463790295,
+        "spread": 1153.3681662257181,
+        "first_active_shift": 5302.714340040668
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 9,
+      "objectives": {
+        "zero": 645.1520658222272,
+        "lower": 2412.819531606669,
+        "upper": 2820.1275726531044,
+        "spread": 987.4447404647065,
+        "first_active_shift": 6141.101337398371
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 10,
+      "objectives": {
+        "zero": 1333.7111108315626,
+        "lower": 2355.5512302743705,
+        "upper": 4311.87098660581,
+        "spread": 2825.240294934145,
+        "first_active_shift": 3875.8911031880043
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 11,
+      "objectives": {
+        "zero": 831.2416562803585,
+        "lower": 2935.790501939253,
+        "upper": 2758.648540357839,
+        "spread": 1154.286390244842,
+        "first_active_shift": 7015.424391409981
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 12,
+      "objectives": {
+        "zero": 1019.7475217527577,
+        "lower": 1235.3502753421556,
+        "upper": 3136.528164890443,
+        "spread": 1167.384304525598,
+        "first_active_shift": 8511.753368782955
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 13,
+      "objectives": {
+        "zero": 2116.240013046587,
+        "lower": 2158.337570546287,
+        "upper": 2117.8374455289577,
+        "spread": 2133.4627611568326,
+        "first_active_shift": 2114.238133439496
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 14,
+      "objectives": {
+        "zero": 1226.1273660227755,
+        "lower": 2695.048576335196,
+        "upper": 2182.219638915016,
+        "spread": 1416.6059640419098,
+        "first_active_shift": 8088.174667828764
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 15,
+      "objectives": {
+        "zero": 2031.2547942424208,
+        "lower": 2263.6734058559273,
+        "upper": 3847.782688168241,
+        "spread": 2362.486721277223,
+        "first_active_shift": 10959.269721029403
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 16,
+      "objectives": {
+        "zero": 1671.178342426689,
+        "lower": 1396.5198275078083,
+        "upper": 1106.5280819721988,
+        "spread": 1709.4912297810379,
+        "first_active_shift": 10462.822503627915
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 17,
+      "objectives": {
+        "zero": 17388.26663426197,
+        "lower": 9049.393071833052,
+        "upper": 9603.861887340252,
+        "spread": 14613.124086221638,
+        "first_active_shift": 13880.28048950318
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 18,
+      "objectives": {
+        "zero": 1459.3754899497565,
+        "lower": 1735.7499547772013,
+        "upper": 1707.1411961250496,
+        "spread": 1557.736406275542,
+        "first_active_shift": 4062.326462607005
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 19,
+      "objectives": {
+        "zero": 1493.9275331987756,
+        "lower": 2372.135298728109,
+        "upper": 2281.2506957960895,
+        "spread": 1622.5306847245395,
+        "first_active_shift": 6329.2918637039365
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 20,
+      "objectives": {
+        "zero": 1453.932558363099,
+        "lower": 2723.038314771847,
+        "upper": 3265.676546516973,
+        "spread": 1725.1281586395994,
+        "first_active_shift": 7972.057994914661
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 21,
+      "objectives": {
+        "zero": 962.3992303326806,
+        "lower": 2665.086041505044,
+        "upper": 2697.29971539866,
+        "spread": 1374.8335785667125,
+        "first_active_shift": 6906.525089694063
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 22,
+      "objectives": {
+        "zero": 1074.1801332412629,
+        "lower": 2412.82916262829,
+        "upper": 2132.141080334553,
+        "spread": 1240.8378900191078,
+        "first_active_shift": 6984.545402775664
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 23,
+      "objectives": {
+        "zero": 1366.5828591572308,
+        "lower": 3714.4030507817915,
+        "upper": 2067.9971161703497,
+        "spread": 1482.1047480667419,
+        "first_active_shift": 5354.936635195799
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 24,
+      "objectives": {
+        "zero": 1166.627967780297,
+        "lower": 1032.6741298989155,
+        "upper": 1354.1055049330848,
+        "spread": 1196.3981476298145,
+        "first_active_shift": 2749.689848861135
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 25,
+      "objectives": {
+        "zero": 1488.7429911100146,
+        "lower": 2487.9112607870084,
+        "upper": 2456.0607069685875,
+        "spread": 1774.3900918810905,
+        "first_active_shift": 5914.537039850615
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 26,
+      "objectives": {
+        "zero": 893.4059227029818,
+        "lower": 3229.6628812625554,
+        "upper": 2424.532001370349,
+        "spread": 1737.9645676100392,
+        "first_active_shift": 4772.288983266171
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 27,
+      "objectives": {
+        "zero": 727.9280713159676,
+        "lower": 2445.9295803109053,
+        "upper": 5683.309149438668,
+        "spread": 1160.175057337418,
+        "first_active_shift": 4898.046744980803
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 28,
+      "objectives": {
+        "zero": 859.2615439600693,
+        "lower": 3546.3337958145853,
+        "upper": 1694.2449258777385,
+        "spread": 1014.4663022858707,
+        "first_active_shift": 4234.521458491065
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 29,
+      "objectives": {
+        "zero": 1668.4519979038694,
+        "lower": 2551.265977562255,
+        "upper": 2609.596036437577,
+        "spread": 2178.2330824939822,
+        "first_active_shift": 7402.935519187859
+      }
+    },
+    {
+      "dimension": 30,
+      "problem_id": 30,
+      "objectives": {
+        "zero": 30058.698233911437,
+        "lower": 26137.385191041067,
+        "upper": 27908.022080208866,
+        "spread": 23746.487265484997,
+        "first_active_shift": 29697.777135625645
+      }
+    }
+  ]
+}
