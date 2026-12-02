@@ -99,6 +99,7 @@ def export_comparison_tables(report, output_dir):
     for index, function_id in enumerate(report['function_ids']):
         representative = comparisons[algorithms[0]]['functions'][index]
         solver_id = team['selected_solver_ids'][index]
+        member_round = report['member_rounds'][solver_id - 1] if 'member_rounds' in report else solver_id
         row = {'Benchmark': function_id}
         for algorithm in algorithms:
             result = comparisons[algorithm]['functions'][index]
@@ -106,7 +107,7 @@ def export_comparison_tables(report, output_dir):
                 f"{result['reference_mean']:.4e} ({result['reference_std']:.4e}) {result['outcome']}"
             )
         row['Representative solver'] = (
-            f"{representative['team_mean']:.4e} ({representative['team_std']:.4e}) [S{solver_id}]"
+            f"{representative['team_mean']:.4e} ({representative['team_std']:.4e}) [S{member_round}]"
         )
         table_rows.append(row)
         representative_rows.append({
@@ -136,7 +137,7 @@ def export_comparison_tables(report, output_dir):
 
 
 def compare_results(solver_results, benchmark_ids, reference_dir, dimension, output_dir,
-                    alpha=0.05, suite='cec2014'):
+                    alpha=0.05, suite='cec2014', member_rounds=None):
     """Compare every first-k team using the legacy best-mean and rank-sum rules.
 
     ``solver_results`` has shape (solvers, functions, runs), in round order.
@@ -182,6 +183,7 @@ def compare_results(solver_results, benchmark_ids, reference_dir, dimension, out
         'dimension': dimension,
         'function_ids': benchmark_ids,
         'runs_per_solver': values.shape[2],
+        'member_rounds': list(range(1, values.shape[0] + 1)) if member_rounds is None else member_rounds,
         'objective_scale': 'raw_composite_objective' if suite == 'sampled' else 'cec_error_f_minus_100F',
         'objective': (
             'raw legacy composite objective; lower is better; no CEC bias subtraction'
@@ -204,7 +206,7 @@ def compare_results(solver_results, benchmark_ids, reference_dir, dimension, out
                 'numeric_format': '.4e',
                 'outcome_direction': 'team',
                 'footer_order': ['wins', 'ties', 'losses'],
-                'representative_solver': 'mean (population std) [S + 1-based round-order solver ID]',
+                'representative_solver': 'mean (population std) [S + source round, including bootstrap round 0]',
             },
         },
         'reference_manifest': reference_manifest,

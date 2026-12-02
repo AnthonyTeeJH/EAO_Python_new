@@ -72,6 +72,7 @@ def compare_benchmark(result_dir, reference_dir=None, output_dir=None, alpha=0.0
         values, manifest["function_ids"],
         Path(reference_dir).resolve() if reference_dir else get_reference_dir(suite),
         manifest["dimension"], destination, alpha=alpha, suite=suite,
+        member_rounds=[member["round"] for member in manifest["team"]],
     )
     # Keep the mapping from array positions in comparison tables to saved rounds.
     context = {
@@ -104,7 +105,7 @@ def _progress(record, completed, total):
 def build_parser():
     parser = argparse.ArgumentParser(description=__doc__)
     subparsers = parser.add_subparsers(dest="command", required=True)
-    run = subparsers.add_parser("run", help="Evaluate the best solver from every saved round")
+    run = subparsers.add_parser("run", help="Evaluate the saved team in member order")
     run.add_argument("--experiment", required=True, help="Experiment directory or rounds_summary.json")
     run.add_argument("--suite", choices=("cec2014", "sampled"), default="cec2014",
                      help="CEC2014 or the fixed legacy randomly sampled problem sets")
