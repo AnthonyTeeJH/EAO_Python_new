@@ -97,3 +97,20 @@ NumPy's legacy `np.float` alias.
 ```powershell
 python -c "from src.solver_template.external import load_external; print(load_external('lshade').apply)"
 ```
+
+### Representatives for one completed CEC2014 team
+
+```powershell
+python -m src.benchmark representatives --experiment "results\<mixed-run>"
+```
+
+Supply one seven-round mixed run with 10D and 30D endpoints (30 functions,
+30 runs per member, benchmark seed 2026). Find counts and per-instance choices
+in `benchmark/representatives/` and full-team tables, p-values and win/tie/loss
+counts in each dimension's `comparison_four_baselines/`. The lowest unrounded
+mean wins each function, with exact ties going to the first manifest member.
+All 30 errors of that member enter the two-sided unpaired rank-sum test against
+CMA-ES, ES, JHSolver and SGA. Signs follow the team's mean error at unadjusted
+alpha 0.05. A partial run reports completed dimensions and exits with status 1.
+The separate `compare` command still evaluates all team prefixes and archived
+references. Both report endpoint performance under nominal evaluation budgets.
